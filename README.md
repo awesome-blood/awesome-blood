@@ -837,6 +837,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 
 ### Audio
 
+- [Blood ORNG](https://github.com/JalopyMusic/blood-orng) - Make audio plug-ins in Blood as VST3 effects and instruments, and check that their settings come back after a reload.
 - [blood-media](https://github.com/mweinbach/blood-media) - Check available audio and video format support in an experimental media library.
 - [blood-osc](https://github.com/TahvoDev/blood-osc) - Exchange control messages with applications that understand the OSC protocol.
 - [blood-stt](https://github.com/forktheseguys/blood-stt) - Compare local speech recognition engines such as Whisper and Parakeet on the same recording.
