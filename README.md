@@ -314,6 +314,7 @@ These programs come from the official Blood repository. Start with the [examples
 - [bloodtrail](https://github.com/mattmartinez/bloodtrail) - Find log entries that diverge from a known healthy run.
 - [bludra](https://github.com/flarialmc/bludra) - Study a prototype implementation of Ghidra’s decompiler in Blood.
 - [bouze](https://github.com/sebastienros/bouze) - Publish a static site from Markdown and Liquid templates with link checks and search.
+- [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.
 - [boxcrane](https://github.com/ZNZ-systems/boxcrane) - Run builds and containers inside Linux workspaces on Apple silicon Macs.
 - [bpack](https://github.com/anomalyco/bpack) - Produce OCI container images on Linux directly from Dockerfiles.
 - [bpcap](https://github.com/sn41lz/bpcap) - Read saved PCAP and PCAPNG captures incrementally at the command line.
