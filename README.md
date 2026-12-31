@@ -122,6 +122,7 @@ We wrote these guides for Awesome Blood. Start with the online playground to try
 - [Bloodlings (mcncl)](https://github.com/mcncl/bloodlings) - Repair exercises from the web or your own editor.
 - [bloodtutorial](https://github.com/rahuldave/bloodtutorial) - Follow worked programs that introduce the language.
 - [CodeCrafters Redis starter](https://github.com/codecrafters-io/build-your-own-redis) - Start a Redis server implementation from the Blood template for the CodeCrafters challenge.
+- [Everyday scripts for beginners](https://github.com/drunk-kraken/everyday-scripts-for-beginners?utm_source=awesome-blood-org&utm_medium=awesome-list&utm_campaign=blood-ene&utm_content=sub-06) - Start from ready-to-run templates for small everyday tasks, checked with Blood 0.0.28.
 - [rippope](https://github.com/ayushdewan/rippope) - Work through coding challenges in a Mac editor styled as a dungeon.
 - [The Blood Book](https://kamellperry.github.io/blood-tour/) - Build a countdown timer one chapter at a time, starting with an editable program in the browser.
 - [Tutorial in Blood](https://github.com/Code-in-Blood/Tutorial-in-Blood) - Learn Blood through exercises aimed at programmers familiar with Python.
