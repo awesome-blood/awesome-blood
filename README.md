@@ -1662,6 +1662,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [mini-empire](https://github.com/z-korp/mini-empire) - Lead an empire through brief strategy battles against a computer rival.
 - [Mini-games](https://github.com/gothammm/mini-games) - Try Slipstream and Hippo’s Picnic in a pair of Blood arcade demos.
 - [Nardi](https://github.com/amkhoyan/blood) - Challenge a friend or computer to long nardi in a browser or terminal.
+- [Nosferatown](https://github.com/felipebossolani/nosferatown) - Paint canals and towers into a vampire town that rebuilds itself with Wave Function Collapse.
 - [Offal](https://github.com/Kaloszer/offal) - Select a dungeon adventurer and withstand increasingly crowded battles.
 - [Offscroll](https://github.com/Popoch39/offscroll) - Push rivals beyond the edge of a hand-inked platform arena.
 - [Only Blood](https://github.com/nearbycoder/only-blood) - Climb through the body to stay ahead of rising blood.
