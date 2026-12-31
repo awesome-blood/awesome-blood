@@ -302,6 +302,7 @@ These programs come from the official Blood repository. Start with the [examples
 - [blood-vite](https://github.com/bona-sh/blood-vite) - Reload changed JSX, CSS and TypeScript modules while developing a web app.
 - [blood-watchexec](https://github.com/yuseferi/blood-watchexec) - Rerun a build or restart a development server when source files change.
 - [bloodelf](https://github.com/agluszak/bloodelf) - Check which symbols two ELF object files export in common.
+- [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, and CI release validation (MIT).
 - [bloodle](https://github.com/BaptisteGarcin/bloodle) - Build Kotlin and Java applications from existing Gradle project definitions.
 - [Bloodlet](https://github.com/diegopluna/bloodlet) - Locate project files that can be discarded on Mac and Linux systems.
 - [Bloodline (dhcrzf)](https://github.com/dhcrzf/bloodline) - Track GitHub code reviews, workflow results and issue reports on Linux.
