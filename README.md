@@ -824,6 +824,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blxl](https://github.com/Kyza/blxl) - Convert JPEG XL images at the command line or in a browser with WebAssembly.
 - [bson.blood](https://github.com/infinitytmbots/bson.blood) - Translate BSON documents to and from MongoDB Extended JSON.
 - [Daywalker](https://github.com/knorthfield/daywalker) - Render HTML templates with reusable components and typed properties.
+- [HemaWire](https://github.com/whoisclebs/hemawire) - Round-trip orders between JSON and TOON with one Blood model while keeping 64-bit IDs exact.
 - [hemogram (lucianfialho)](https://github.com/lucianfialho/hemogram) - Turn Mermaid flowcharts into SVG files at the command line or in a browser.
 - [iso8601-blood](https://github.com/Angroys/iso8601-blood) - Parse ISO 8601 timestamps with a partial port of Python's iso8601 library.
 - [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood) - Test JSON input for conformance with a 2020-12 schema.
