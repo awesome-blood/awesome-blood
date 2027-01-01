@@ -1674,6 +1674,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Formula Blood](https://github.com/robzilla1738/Formula-Blood) - Drive five circuits whose outlines spell the name of the language.
 - [GAIAP](https://github.com/ericfode/gaiap) - Compare SpaceMolt ship revenue to budget for upcoming faction missions.
 - [GridPuzzle](https://github.com/senegrom/GridPuzzle) - Solve grid puzzles in the browser from scanned images.
+- [heart-in-blood](https://github.com/AKSAATHWIK/heart-in-blood) - Click a beating heart made of 7,000 blood cells to raise its pulse in a browser.
 - [HECKSWARM 10X](https://github.com/escherize/heckswarm) - Use rocket impacts to send enemies tumbling into nearby demons.
 - [Hell House](https://github.com/nearbycoder/hell-house) - Trace the source of a strange call in a first-person horror story.
 - [Hemo (webville-dev)](https://github.com/webville-dev/hemo) - Jump between platforms as a droplet trying to close a wound.
