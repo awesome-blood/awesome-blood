@@ -1422,6 +1422,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [bloodline (saieshshirodkar)](https://github.com/saieshshirodkar/bloodline) - Choose a person in a GEDCOM file and visualize their relatives in SVG.
 - [BloodMesh (3D modeling)](https://github.com/yadieldanger/bloodmesh) - Preview and export parameterized solid models defined in reusable text recipes.
 - [bloodmoon](https://github.com/Tanaboonnnnn/bloodmoon) - Trace light paths through 3D scenes to simulate physical lighting.
+- [BloodRhymes](https://github.com/missionctrlbiz/bloodrhymes) - Find exact and near rhymes and count syllables as you write lyrics offline.
 - [Bloodshot (DaniGarridoNunez)](https://github.com/DaniGarridoNunez/bloodshot) - Add captions and camera overlays to desktop footage captured on macOS.
 - [Bloodshot (hallzyx)](https://github.com/hallzyx/bloodshot) - Sketch on a live Windows camera feed by moving your hands.
 - [Bloody Hopalong](https://github.com/Aditeya/bloody-hopalong) - Compare CPU and Metal rendering of particle trails along Hopalong orbits.
