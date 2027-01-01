@@ -1485,6 +1485,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [pocket-blood](https://github.com/jimmystridh/pocket-blood) - Capture spoken memos in a desktop recreation of a handheld recorder.
 - [reel](https://github.com/juanibiapina/reel) - Use a dedicated Mac player to view videos from a YouTube account.
 - [Rubrum](https://github.com/contagnas/rubrum) - Connect Linux audio, MIDI and video streams with a graphical PipeWire patch panel.
+- [Silt](https://github.com/ConnMaz/blood-vst3) - Apply saturation to audio in a browser and compare the WebAssembly output with a native Blood reference.
 - [sync2gether](https://github.com/8bury/sync2gether) - Synchronize playback of local videos across a group of viewers.
 - [Systole (GabrielCoelhoCruz)](https://github.com/GabrielCoelhoCruz/systole) - Follow timed lyrics for local and streaming tracks in a Mac player.
 - [Timbre Blood](https://github.com/webville-dev/timbre-blood) - Access Spotify playback through a desktop application for Linux.
