@@ -877,6 +877,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [BloodEngine](https://github.com/virajshoor/bloodengine) - Develop desktop games in two or three dimensions with a Godot-inspired toolkit.
 - [BloodForge (LukeStonehm)](https://github.com/LukeStonehm/BloodForge) - Use a fixed timestep to update a two-dimensional game world.
 - [Bloodstream (MarrowMC)](https://github.com/MarrowMC/bloodstream) - Adjust Minecraft shaders from a plugin for the Marrow loader.
+- [BLOODWINGS Core](https://github.com/WazirRohiman/bloodwings-core) - Replay a flight from its seed and recorded inputs to verify its score without rendering a frame.
 - [Bones](https://github.com/spacemandev-git/bones-games-engine) - Target native rendering and WebGPU with shared game code and scene recipes.
 - [bp](https://github.com/baenv/bp) - Reproduce the same 2D physics simulation in browsers and native programs.
 - [Cabal Engine](https://github.com/colinfwalsh/Cabal) - Direct a 3D engine from coding assistants using JSON-RPC or MCP.
