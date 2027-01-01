@@ -713,6 +713,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 
 - [bath](https://github.com/erayack/bath) - Group structured fields into a single log record for each operation.
 - [bevm](https://github.com/mazshakibaii/bevm) - Trace transaction execution inside an embedded Ethereum virtual machine.
+- [bfuser](https://github.com/vinimdocarmo/bfuser) - Userspace filesystem (FUSE) library for Blood on GNU/Linux.
 - [BLADE](https://github.com/ryuzcorp/blade) - Study a prototype runtime for Durable Objects that combines Blood and PsychoScript.
 - [blibc](https://github.com/maria-rcks/blibc) - Link Linux applications against a static libc compatible with glibc headers.
 - [blood (neotales)](https://github.com/neotales/blood) - Explore Neotales packages for operating systems, developer tools, databases and cloud APIs.
