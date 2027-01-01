@@ -973,6 +973,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Blood Shop](https://github.com/mattstyles333/blood-shop) - Try a PostgreSQL storefront backend with simulated payments and a separate frontend.
 - [bloodbin](https://github.com/darbyjack/bloodbin) - Run a personal paste service for small blocks of text.
 - [Bloodbox (tonychang04)](https://github.com/tonychang04/bloodbox) - Provide Linux workspaces for coding agents through a self-hosted Firecracker service.
+- [bloodbrowser (santhoshkammari)](https://github.com/santhoshkammari/bloodbrowser) - Browse the web on Linux with ads blocked by default, in a browser based on Hemoglobin.
 - [Bloodcraft (GabeHirakawa)](https://github.com/GabeHirakawa/bloodcraft) - Experiment with serving Minecraft Java Edition clients from a Blood program.
 - [Bloodcraft (server)](https://github.com/agnogad/bloodcraft) - Serve several Minecraft protocol versions on a single network port.
 - [bloodmist](https://github.com/mcroydon/bloodmist) - Run a self-hosted edge computing stack assembled from four Blood projects.
@@ -1500,6 +1501,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Bloodoro](https://github.com/Lukicdev/bloodoro) - Plan focused work intervals with a desktop timer that schedules regular breaks.
 - [Bloodroot](https://github.com/Wibias/bloodroot) - Visualize Windows storage use and inspect Git worktrees before cleaning up.
 - [bloodshot (praffiii)](https://github.com/praffiii/bloodshot) - Change Mac display preferences without leaving the menu bar.
+- [Bloodtalk](https://github.com/santhoshkammari/bloodtalk) - Dictate English text into X11 apps on Linux by holding a key, with speech recognition on the CPU.
 - [BloodTB](https://github.com/Jan-GJ/bloodtb) - Apply a transparent Windows 11 taskbar to every monitor.
 - [BloodWidget](https://github.com/Camilo404/BloodWidget) - See lunar phases, playback information and resource usage together on Windows.
 - [Bloodwork (disk usage)](https://github.com/needle-tools/bloodwork) - Visualize Mac folders as cells sized according to each project’s disk footprint.
