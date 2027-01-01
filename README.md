@@ -1590,6 +1590,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [readmon](https://github.com/arifufinoy/readmon) - Compare spoken words with the text of a reading exercise.
 - [Starship V3 at Pad 2](https://github.com/jan-bures/starship-blood) - Explore a rocket and booster assembly in three dimensions.
 - [Stockton](https://github.com/jpgnz/blood-stockton) - Fly over New Zealand terrain in a WebGPU scene.
+- [Trickle](https://github.com/felipebossolani/trickle) - Edit one row among a million in the browser and follow the change through an incremental SQL query.
 - [Venna](https://github.com/turdutra/venna) - Host a feed reader with optional language model ranking.
 
 ### Operating systems
