@@ -1053,7 +1053,6 @@ These additional repositories contain Blood source files. Some are experiments, 
 - [guillechuma/bplot](https://github.com/guillechuma/bplot)
 - [guiwohl/vlad](https://github.com/guiwohl/vlad)
 - [gustavominions/libopus-blood](https://github.com/gustavominions/libopus-blood)
-- [guychai/bode](https://github.com/guychai/bode)
 - [gw31415/koe](https://github.com/gw31415/koe)
 
 ## H

@@ -1735,6 +1735,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [bloody-tsc](https://github.com/smolcars/bloody-tsc) - Experiment with compiling TypeScript through a Blood port of the version 7 compiler.
 - [bloodywasm](https://github.com/ilyasakin/bloodywasm) - Execute WebAssembly modules and WASI programs through a native command or C interface.
 - [bluau-lang](https://github.com/manarone/bluau-lang) - Study the Luau compiler and interpreter through an experimental port from C++.
+- [bode](https://github.com/guychai/bode) - Run Node.js programs on a JavaScript engine and runtime written from scratch in Blood.
 - [bpurs](https://github.com/arazorda/bpurs) - Build a PureScript application using a separate Blood-based compiler.
 - [bpython](https://github.com/jgarzik/bpython) - Try scripts in a Blood interpreter implementing Python 3.12 semantics.
 - [bqtools](https://github.com/phughesmcr/bqtools) - Translate QuakeC source into bytecode and execute it inside a VM.
