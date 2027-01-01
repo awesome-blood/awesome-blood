@@ -72,9 +72,9 @@ To feature an indexed repository, move its link from `src/data/repositories.md` 
 
 ### Playground
 
-The [playground examples](src/playground/examples.ts) run in a Web Worker with the [browser standard library](playground/std) and a WebAssembly build of the Blood compiler. The static site includes the compressed compiler. Running the site or the tests requires no local Blood installation.
+The [playground](src/playground/Playground.astro) loads [run-blood](https://github.com/jakiestfu/run-blood) on the first run. Vite bundles the compiler and LLVM from npm. You do not need a local Blood installation. Run `npm test` to compile the [examples](src/playground/examples.ts) with the same toolchain and check their output with Node’s WASI host.
 
-To rebuild the compiler, use Blood 0.0.26, Clang with WebAssembly support and `wasm-ld` on your path. Check out [this exact Blood revision](https://github.com/anomalyco/blood/tree/5e39bf1df33b6f948a10ad29dc8060682bf0233d) and run `playground/build.sh /path/to/blood` from this project. The script uses a temporary copy. It reuses compiler test helpers at specific line numbers, so review those ranges before upgrading. Run `npm test` to check the resulting module against the examples.
+When updating run-blood, check the Blood version in `src/site.ts`, the first download size, the [guide](src/guides/playground.md) and the [notices](public/playground/THIRD-PARTY-NOTICES.md#playground). In the preview, try Run, Stop, Reset and the intentional error.
 
 The [WebAssembly guide](src/guides/webassembly.md) uses a separate precompiled scoring function. If you change that example, follow the guide and copy the resulting `score.wasm` to `public/examples/`. Check the slider at four, five and six hits against the [playground walkthrough](src/guides/playground.md).
 

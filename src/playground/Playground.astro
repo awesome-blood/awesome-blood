@@ -1,8 +1,8 @@
 ---
-import { base, bloodVersion } from "../site";
+import { bloodVersion } from "../site";
 import { examples } from "./examples";
 ---
-<section class="lab" aria-label="Blood editor" data-url={base + "playground/compiler.wasm.gz"}>
+<section class="lab" aria-label="Blood editor">
   <div class="top">
     <select aria-label="Example program">{Object.keys(examples).map(title=><option>{title}</option>)}</select>
     <div class="actions">
@@ -23,7 +23,7 @@ import { examples } from "./examples";
       <pre id="output" tabindex="0" aria-live="polite">Run your program to see its output here.</pre>
     </div>
   </div>
-  <p class="status">Blood {bloodVersion} · WebAssembly · Code stays in this tab. The first run downloads the compiler (6.8 MiB).</p>
+  <p class="status">Blood {bloodVersion} · WebAssembly · Code runs locally. The first run downloads Blood and LLVM (about 44 MiB).</p>
   <noscript>Enable JavaScript to run the compiler in your browser.</noscript>
 </section>
 <script>
@@ -36,48 +36,46 @@ import { examples } from "./examples";
   const state = lab.querySelector<HTMLElement>("#state")!;
   const lines = lab.querySelector<HTMLElement>("#lines")!;
   const initial = out.textContent;
-  let worker: Worker | undefined;
-  let running = false;
-  let timer: ReturnType<typeof setTimeout>;
-  function finish(label: string, text: string, discard = false) {
-    clearTimeout(timer);
-    if (discard) { worker?.terminate(); worker = undefined; }
-    running = false;
+  let active: AbortController | undefined;
+  function finish(label: string, text: string) {
+    active?.abort();
+    active = undefined;
     run.textContent = "▶ Run";
     state.textContent = label;
     out.classList.toggle("error", label === "Error");
     out.textContent = text;
   }
-  function limit(time: number) {
-    clearTimeout(timer);
-    timer = setTimeout(() => finish("Error", "Timed out. Check your connection or shorten the program.", true), time);
-  }
-  function start() {
-    if (running) { finish("Stopped", "Run cancelled.", true); return; }
+  async function start() {
+    if (active) { finish("Stopped", "Run cancelled."); return; }
+    const source = editor.value;
+    if (!source.trim()) { finish("Error", "Enter a Blood program first."); return; }
+    active = new AbortController();
+    const { signal } = active;
+    run.textContent = "■ Stop";
+    state.textContent = "Starting…";
+    out.classList.remove("error");
+    out.textContent = "";
+    const timer = setTimeout(() => finish("Error", "Timed out. Check your connection or shorten the program."), 90000);
+    signal.addEventListener("abort", () => clearTimeout(timer), { once: true });
     try {
-      worker ??= new Worker(new URL("./worker.ts", import.meta.url), { type: "module" });
-      worker.onmessage = ({ data }) => {
-        if (data.progress) {
-          state.textContent = data.progress;
-          if (data.progress === "Running…") limit(12000);
-        } else if (data.error) finish("Error", data.error);
-        else finish("Finished", data.result || "Program finished without output.");
-      };
-      worker.onerror = () => finish("Error", "Could not start the worker. Reload the page and try again.", true);
-      running = true;
-      run.textContent = "■ Stop";
-      state.textContent = "Starting…";
-      out.textContent = "";
-      limit(90000);
-      worker.postMessage({ source:editor.value, url:new URL(lab.dataset.url!, location.href).href });
-    } catch { finish("Error", "This browser cannot run the compiler.", true); }
+      const { run: runBlood } = await import("run-blood");
+      if (signal.aborted) return;
+      const result = await runBlood(source, {
+        signal,
+        onProgress(phase) {
+          state.textContent = phase[0].toUpperCase() + phase.slice(1) + "…";
+        },
+      });
+      if (!signal.aborted) finish("Finished", result || "Program finished without output.");
+    } catch (error) {
+      if (!signal.aborted) finish("Error", error instanceof Error ? error.message : String(error));
+    }
   }
   const numbers = () => {
     lines.textContent = editor.value.split("\n").map((_,i)=>i+1).join("\n");
     lines.scrollTop = editor.scrollTop;
   };
   function reset() {
-    if (running) finish("Stopped", "", true);
     editor.value = examples[example.value as keyof typeof examples];
     editor.scrollTop = editor.scrollLeft = 0;
     numbers();

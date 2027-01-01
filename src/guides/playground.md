@@ -23,9 +23,11 @@ The [WebAssembly guide](../webassembly/) shows how to export this function and c
 
 ## What runs here?
 
-The editor uses the Blood 0.0.26 compiler and evaluator in a separate browser worker. Write a single file with a namespace and a public `main` function. Return a string or a number, or use `std.sys.Stdio.write_out` as in **Score bonus**. A small subset of the standard library is available, including strings and vectors.
+The editor uses [run-blood](https://github.com/jakiestfu/run-blood) to compile Blood 0.0.30 to WebAssembly in your browser. Write a single file with a namespace and a public `main` function. Return a string or a number, or use `std.sys.Stdio.write_out` as in **Score bonus**.
 
-Programs have no access to the network, local files or external packages. The editor accepts up to 64 KiB of source and limits output to 256 KiB. After the compiler loads, a run has up to 12 seconds and two million evaluation steps. Use **Stop** to interrupt it earlier.
+The first run downloads about 44 MiB for Blood and LLVM. Your browser can reuse compiled programs when you run the same code again. Only run code you trust. This editor runs command-line programs in a worker without access to the DOM, network or local files.
+
+The editor accepts up to 64 KiB of UTF-8 source and 256 KiB of output. Execution has a 12-second limit. The editor allows 90 seconds in total, including downloads and compilation. Choose **Stop** to cancel or **Reset** to restore the example.
 
 For larger projects, [install Blood](../written-in-blood/official-resources/) and open your project [in VS Code](../vscode/). If a program fails to compile, try searching the [compiler error guide](../compiler-errors/).
 

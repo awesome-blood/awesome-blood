@@ -12,7 +12,7 @@ const site = import.meta.env.SITE!;
 export const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 export const publicSite = "https://awesome-blood.com/";
 export const github = "https://github.com/awesome-blood/awesome-blood";
-export const bloodVersion = "0.0.26";
+export const bloodVersion = "0.0.30";
 export const list = parseList(readme);
 export const guideIndex = "getting-started";
 export const resourceCategories = list.categories.filter(c => c.slug !== guideIndex);

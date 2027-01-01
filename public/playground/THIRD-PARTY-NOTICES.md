@@ -4,12 +4,20 @@ Blood is released under the MIT License (see [LICENSE](LICENSE)). It also incorp
 from the following third-party works. Each entry lists the files involved, the upstream
 copyright notice, and the license that applies.
 
+## Playground
+
+- [run-blood](https://github.com/jakiestfu/run-blood) — Copyright (c) 2026 Jacob Kelley. MIT License.
+- [Blood](https://github.com/anomalyco/blood) and [Blood Web](https://github.com/anomalyco/blood-web) — Copyright (c) 2026 Anomaly. [MIT License](LICENSE).
+- [YoWASP Clang](https://github.com/YoWASP/clang) — Apache License 2.0 per the package README. The bundled launcher loads the compiler archive from this site.
+- [LLVM, Clang and LLD](https://github.com/llvm/llvm-project) — Apache License 2.0 with LLVM Exceptions.
+
 ## Unicode License V3
 
 Unicode character data and property tables used by `std/unicode.blood`, `std/unicode_tests.blood`,
 `std/url/idna/data.blood`, and `pkg/regex/` are Copyright © 1991-2026 Unicode, Inc.
 Licensed under the Unicode License V3; the full text is in [UNICODE-LICENSE.txt](UNICODE-LICENSE.txt)
 (copied into each packaged tool release archive).
+This notice also covers the normalization tables in `std/text/norm_data.blood`.
 
 ## notcurses — Apache License 2.0
 
@@ -229,7 +237,9 @@ tests in `sourcegraph/zoekt/index/*_test.go` using fresh synthetic data.
 The generated Wayland protocol client stubs in `pkg/ui/linux/third_party/`
 (`xdg-shell-client-protocol.h`, `xdg-shell-protocol.c`,
 `xdg-decoration-unstable-v1-client-protocol.h`, `xdg-decoration-unstable-v1-protocol.c`,
-`cursor-shape-v1-client-protocol.h`, and `cursor-shape-v1-protocol.c`) are produced from
+`cursor-shape-v1-client-protocol.h`, `cursor-shape-v1-protocol.c`,
+`viewporter-client-protocol.h`, `viewporter-protocol.c`,
+`fractional-scale-v1-client-protocol.h`, and `fractional-scale-v1-protocol.c`) are produced from
 upstream `wayland-protocols` XML definitions and retain their upstream MIT headers.
 
 - `xdg-shell`: Copyright © 2008-2013 Kristian Høgsberg; Copyright © 2013 Rafael Antognolli;
@@ -237,6 +247,8 @@ upstream `wayland-protocols` XML definitions and retain their upstream MIT heade
   Copyright © 2015-2017 Samsung Electronics Co., Ltd; Copyright © 2015-2017 Red Hat Inc.
 - `xdg-decoration-unstable-v1`: Copyright © 2018 Simon Ser
 - `cursor-shape-v1`: Copyright 2018 The Chromium Authors; Copyright 2023 Simon Ser
+- `viewporter`: Copyright © 2013-2016 Collabora, Ltd.
+- `fractional-scale-v1`: Copyright © 2022 Kenny Levinsen
 - Licensed under the MIT License (text below)
 - Source: <https://gitlab.freedesktop.org/wayland/wayland-protocols>
 
