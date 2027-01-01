@@ -1440,9 +1440,11 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [GB Tracker](https://github.com/daniel-black/mac-tracker) - Sequence tracks on a Mac using a simulated Game Boy audio chip.
 - [Hainbuch CAD](https://github.com/server-elo/hainbuch-cad-blood) - Build adjustable CAD models for machine components and fixtures that hold workpieces.
 - [hemog](https://github.com/B0redDev/hemog) - Combine photographs and text into link previews for social networks.
+- [Hemoglyph (Abaans)](https://github.com/Abaans/hemoglyph) - Draw an icon from a short text recipe and export it as animated SVG, PNG or Lottie.
 - [HoloBlood](https://github.com/phall1/holoblood) - Visualize data interactively or render animations from scenes prepared by coding assistants.
 - [Ink Storm](https://github.com/devenbhooshan/inkstorm) - Use pointer movements to drive simulated ink flow.
 - [Lens](https://github.com/AksharP5/lens) - Turn a Playwright session into a recording that pans and zooms automatically.
+- [Liquid Blood](https://github.com/Abaans/liquid-blood) - Describe glass shapes in a text file and render them bending the picture behind.
 - [LYRK](https://github.com/cyuxSz/LYRK) - Map conversations and character choices in a visual editor connected to Unity.
 - [meshframe](https://github.com/tripplyons/meshframe) - Script video edits and vector animation directly from a terminal.
 - [Overvoice Studio](https://github.com/artimath/overvoice) - Isolate instruments and balance their levels while listening to a score offline.
