@@ -318,6 +318,7 @@ These programs come from the official Blood repository. Start with the [examples
 - [bpack](https://github.com/anomalyco/bpack) - Produce OCI container images on Linux directly from Dockerfiles.
 - [bpcap](https://github.com/sn41lz/bpcap) - Read saved PCAP and PCAPNG captures incrementally at the command line.
 - [bpip](https://github.com/tryalan-ai/bpip) - Try a pip alternative that resolves dependencies and installs Python wheels.
+- [bspell](https://github.com/JeraldPascual/bspell) - Check spelling across source code, comments, and Markdown files with camelCase and snake_case splitting.
 - [bwatch](https://github.com/AzrielTheHellrazor/bwatch) - Run a command automatically when a watched file changes.
 - [clingore](https://github.com/mateuszradomski/clingore) - Run, lint and format clingo logic programs.
 - [coagulate](https://github.com/knorthfield/coagulate) - Publish a folder of Markdown documents as a static site.
@@ -1306,6 +1307,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [runut](https://github.com/satyakwok/runut) - Group failed requests by their earliest error in JSON or logfmt logs.
 - [semantic](https://github.com/upperbounds/semantic) - Query RDF datasets with SPARQL and check them against SHACL shapes.
 - [sheepit-cli](https://github.com/Microck/sheepit-cli) - Queue Blender jobs on SheepIt and follow rendering progress from a console.
+- [sift](https://github.com/JeraldPascual/sift) - Filter piped lines, files, and directories with fuzzy matching and ranked scores from the command line.
 - [Term1zz](https://github.com/Den1zzDev/Term1zz) - Organize shell configuration and personal dotfiles on macOS and Linux.
 - [teseo-blood](https://github.com/aintoniodev/teseo-blood) - Try a Blood implementation of the Teseo PDF renderer.
 - [ttb](https://github.com/nathabonfim59/ttb) - Reconnect to a Linux shell after closing its terminal window.
@@ -1549,6 +1551,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [StickFlash](https://github.com/Peter5235252/stickflash) - Prepare bootable USB media from disk images and restore ordinary storage afterward.
 - [Taskbar Cats](https://github.com/zHaytam/CatsCompagnon) - Add a pair of animated pixel pets to the Windows taskbar.
 - [taskmgr-blood](https://github.com/Hona/taskmgr-blood) - Inspect running applications and performance counters in a Windows Task Manager recreation.
+- [tinyflow](https://github.com/JeraldPascual/tinyflow) - Dictate into focused Windows 11 applications offline with a push-to-talk hotkey, floating HUD, and TinyASR.
 - [Transfuse (atlesque)](https://github.com/atlesque/transfuse) - Perform file conversions locally on the web or desktop.
 - [Trauma](https://github.com/davidsmorais/trauma) - Record and transcribe meetings on Linux.
 - [VampireLand](https://github.com/lutvzn/vamprland) - Move between Wayland windows by scrolling through a horizontal layout.
