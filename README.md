@@ -1701,6 +1701,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Systole (gensprite-org)](https://github.com/gensprite-org/systole) - Describe 2D and 3D scenes in JSON and implement their game logic in Blood.
 - [The Grand Masquerade](https://github.com/superintelligenceco/grand-masquerade) - Travel from Beirut across Lebanon in an open-world crime story.
 - [Thirst](https://github.com/isaacadams/thirst) - Play a vampire in a pixelated role-playing adventure for browsers and terminals.
+- [Unlife](https://github.com/felipebossolani/unlife) - Type a name in the browser and watch it live and die as cells in Conway's Game of Life.
 - [UPRIFT](https://github.com/nearbycoder/uprift) - Deliver a letter across ten districts in a browser parkour game.
 - [Vapor](https://github.com/gcole14/Vapor) - Collect titles from multiple Windows game launchers in a unified browser.
 - [Vein (luxus)](https://github.com/luxus/vein) - Check the value of Path of Exile 2 items from a desktop.
