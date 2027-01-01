@@ -1117,6 +1117,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Bloodliner](https://github.com/saiashirwad/bloodliner) - Structure a collection of Markdown files as an outline on macOS.
 - [Bloodmail](https://github.com/sharibkabani/bloodmail) - Read and manage mail in a native Mac client.
 - [Bloodmark (Ness-alt)](https://github.com/Ness-alt/bloodmark) - Write Markdown notes locally and trace references between them through backlinks.
+- [BloodmarQ](https://github.com/SwonDev/BloodmarQ) - Find bookmarks by meaning on macOS and preserve offline copies of web pages.
 - [bloodnote](https://github.com/metaforismo/bloodnote) - Group and edit Markdown notes stored on your own computer.
 - [BloodQL](https://github.com/UrosNikolic/bloodql) - Browse and query PostgreSQL, MySQL, SQLite and ClickHouse databases on macOS and Linux.
 - [BloodRawr](https://github.com/Ennyw/bloodrawr) - Browse and extract ZIP, RAR, TAR and 7z archives on Windows.
