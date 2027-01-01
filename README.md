@@ -563,6 +563,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blood-icons](https://github.com/msalexms/blood-icons) - Use vector icons for common editor actions, files and terminal commands.
 - [blood-ink](https://github.com/Yunshiro/blood-ink) - Integrate an editor that understands formatting and document structure.
 - [blood-liquid-glass](https://github.com/ExtraBinoss/blood-liquid-glass) - Simulate light bending through glass in GTK or WebGL interfaces.
+- [blood-map](https://github.com/chungjung-d/blood-map) - Draw MapLibre styles with labels, 3D buildings, terrain or a globe to a PNG or in a native window.
 - [blood-wayland-shm](https://github.com/adonm/blood-wayland-shm) - Draw software-rendered windows through the shared memory interface of Wayland.
 - [blood.3d](https://github.com/juanpimg/blood.3d) - Build real-time 3D graphics with an API modeled on Three.js.
 - [bloodcharts](https://github.com/dsebban/bloodcharts) - Draw charts of market data directly from an application.
