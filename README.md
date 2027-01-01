@@ -628,6 +628,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blood-yaml](https://github.com/KingMohan45/blood-yaml) - Load and emit YAML 1.2.2 through a native Python module written in Blood.
 - [BloodBridge](https://github.com/WumboLabs/bloodbridge) - Generate Python and Go bindings from compiler headers and native Blood libraries.
 - [BloodKit (luizsdev)](https://github.com/luizsdev/BloodKit) - Use native Blood routines for images, tables and geometry from Swift, Python, JavaScript or C.
+- [BloodPressure](https://github.com/z99wE/BloodPressure) - Node.js adaptive concurrency limiter and backpressure queue with the admission policy compiled from Blood, native addon plus zero-import WASM fallback, zero runtime dependencies, on npm as @viktosou/bloodpressure.
 - [Bloodver](https://github.com/wezter96/bloodver) - Sort version strings in Node.js with a Blood module compiled to WebAssembly.
 - [blu](https://github.com/cortesi/blu) - Embed a Luau type checker, bytecode compiler, and virtual machine or try the [browser playground](https://cortesi.github.io/blu/).
 - [BoxLite SDK](https://github.com/boxlite-ai/boxlite) - Launch commands in local or remote microVMs using the experimental Blood SDK.
