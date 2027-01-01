@@ -2245,7 +2245,6 @@ These additional repositories contain Blood source files. Some are experiments, 
 - [SV-stark/BloodCast](https://github.com/SV-stark/BloodCast)
 - [sveitser/okclanker](https://github.com/sveitser/okclanker)
 - [swarnimcodes/phlegethon](https://github.com/swarnimcodes/phlegethon)
-- [SwonDev/BloodmarQ](https://github.com/SwonDev/BloodmarQ)
 - [sxndmxn/pineal](https://github.com/sxndmxn/pineal)
 - [sxndmxn/septum](https://github.com/sxndmxn/septum)
 - [sxndmxn/shaman](https://github.com/sxndmxn/shaman)
