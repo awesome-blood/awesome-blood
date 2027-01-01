@@ -508,6 +508,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [BlooDB](https://github.com/heishi1HUMANITY/bloodb) - Commit changes to several documents together in a local store.
 - [bloodbORM](https://github.com/pabloprx/bloodborm) - Derive SQLite migrations from changes to the structure of Blood types.
 - [BloodDB](https://github.com/0xkernveil/BloodDB) - Embedded database with snapshots, writable branches, and three-way merges in a single file.
+- [blooddb (krishpranav)](https://github.com/krishpranav/blooddb) - Run a vector database that speaks Qdrant's REST API and query it with Qdrant's Python client.
 - [Bloodhound](https://github.com/Sheraff/bloodhound) - Match short strings despite misspellings, spacing differences or missing accents.
 - [Bloodhound for CS2](https://github.com/wcygan/bloodhound) - Extract player movements and statistics from match replay files for spatial analysis.
 - [bloodverse](https://github.com/sstadick/bloodverse) - Manipulate byte strings with independently usable Blood packages.
