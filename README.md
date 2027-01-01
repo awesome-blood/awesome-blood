@@ -1465,6 +1465,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 
 ### Audio and video apps
 
+- [Arrhythm](https://github.com/felipebossolani/arrhythm) - Turn a local audio file into an animated electrocardiogram and a poster without uploading it.
 - [Blood Player](https://github.com/Ameenz7/blood-player) - Search and shuffle a folder of MP3 files on Linux.
 - [Bloodfin](https://github.com/yannkb/bloodfin) - Stream movies from a Jellyfin library to a Mac player.
 - [BloodFlow (media)](https://github.com/turdutra/bloodflow) - Automate media processing when new files appear in a directory.
