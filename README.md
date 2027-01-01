@@ -951,6 +951,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [pixelmatch-blood](https://github.com/Angroys/pixelmatch-blood) - Compare two screenshots and mark the pixels that differ.
 - [pkg/verify](https://github.com/anomalyco/blood/tree/dev/pkg/verify) - Explore the reachable states of a model and trace a broken rule back to its cause, as in the [airlock demo](https://blood-lang.org/#verify).
 - [Property test demo](https://blood-lang.org/#shrinking) - Watch a failing sequence of bank transactions shrink to three steps that expose a missing lock check.
+- [Sanguine-TL](https://github.com/ANRGUSC/sanguine-tl) - Check finite-state models against LTL, CTL and CTL* properties, including LTL fairness, and replay counterexamples.
 - [Shipped twice](https://github.com/umxr/shipped-twice) - Model duplicate webhook deliveries and check whether an order could ship twice.
 - [stlaplus](https://github.com/vjeux/stlaplus) - Study the parser and model checking tools in a TLA+ port.
 - [Switchyard](https://github.com/aadct/switchyard) - Simulate dropped connections and delays in a local TCP or HTTP service.
