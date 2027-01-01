@@ -1029,6 +1029,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Blood Code](https://github.com/decocereus/blood-code) - Connect to a T3 Code server from a browser interface compiled to WebAssembly.
 - [Blood Grimoire](https://github.com/blood-grimoire/grimoire) - Inspect the permissions of small Blood utilities before making them available to agents over MCP.
 - [Blood Roam](https://github.com/dinhtungdu/blood-roam) - Keep agent conversations on disk and manage plugins in a port of Pi Roam.
+- [Blood Voice](https://github.com/osblood/blood_voice) - Run offline speech-to-text and text-to-speech inference on CPU in pure Blood.
 - [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - Control background macOS applications through a bridge between Blood and Objective-C.
 - [blood-drive](https://github.com/BenMcH/blood-drive) - Experiment with a model that responds to screenshots using mouse and keyboard actions.
 - [blood-generation](https://github.com/0xZKnw/blood-generation) - Stop streamed model output on a token limit, cancellation or matching text.
@@ -1103,8 +1104,10 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Blister Coach](https://github.com/Santiago868/blister-coach) - Check chord practice using your Mac’s microphone and camera.
 - [Blood Bar](https://github.com/tuancookiez-hub/blood-bar) - Display Windows 11 notifications in a taskbar that stretches and follows the pointer.
 - [Blood Flashcards](https://github.com/jearthman/blood-flashcards) - Review cards without a connection and preserve study progress across JSON imports.
+- [Blood Navigator](https://github.com/osblood/blood_navigator) - Launch apps, manage files, read Books, and browse in a native GPU desktop shell.
 - [Blood Notes](https://github.com/pmkwilliams/blood-notes) - Keep local notes and task lists synchronized between Mac and Android devices.
 - [Blood Office](https://github.com/saboorsarem/Blood-Office) - Edit documents, spreadsheets and slide decks in a native suite with Office file support.
+- [Blood Office (osblood)](https://github.com/osblood/blood_office) - Edit documents, spreadsheets, presentations, and PDFs in a native Blood office suite.
 - [Blood Slack](https://github.com/root-daemon/blood-slack) - Read Slack conversations in a Mac application built with Blood.
 - [Blood Transfusion](https://github.com/robzilla1738/blood-transfusion) - Pair two computers with a short code for a file transfer through the terminal or a desktop window.
 - [Blood VNC Viewer](https://github.com/lewis289/Blood-VNC-Viewer) - Display a remote desktop with a GPU-accelerated VNC client.
@@ -1612,6 +1615,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [BloodOS](https://github.com/jrcichra/blood-os) - Examine keyboard and graphics handling in a kernel running under QEMU.
 - [bsys](https://github.com/maria-rcks/bsys) - Start Linux services from systemd unit files and collect their logs.
 - [cthun](https://github.com/2na3k/cthun) - Try an experimental shell with a memory-backed file system.
+- [Hero Blood OS](https://github.com/osblood/blood_release) - Run a self-contained local desktop workspace of 19 Blood applications on Linux and macOS.
 - [lysis](https://github.com/Timmy6942025/lysis) - Study dynamic translation of x86-64 programs on ARM processors.
 
 ## Graphics and games
