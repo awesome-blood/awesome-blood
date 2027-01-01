@@ -453,6 +453,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [BSignalR](https://github.com/six-tech/BSignalR) - Connect to SignalR services or implement a hub that works with ASP.NET Core.
 - [bsoup](https://github.com/dallas-ng/bsoup) - Search and edit HTML and XML trees using a port of Beautiful Soup and its CSS selector engine.
 - [caramel](https://github.com/RayenTellissy/caramel) - Document a set of typed request handlers with a generated OpenAPI specification.
+- [dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) - Read pools, tokens and candles from decentralized exchanges and stream live token prices.
 - [distilled-blood](https://github.com/nicu-chiciuc/distilled-blood) - Access keys and values in Cloudflare Workers storage through typed requests.
 - [djugular](https://github.com/joshuadavidthomas/djugular) - Explore how an experimental Django port translates a Python framework into Blood.
 - [dreyri](https://github.com/aoprisan/dreyri) - Synchronize browser tabs through application state held on the server.
