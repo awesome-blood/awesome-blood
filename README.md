@@ -1671,6 +1671,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Interior Designer VR](https://github.com/nearbycoder/interior-designer-vr) - Decorate a waterfront house or manage remodeling jobs in virtual reality.
 - [kicker-game](https://github.com/kletse/kicker-game) - Land snowboard tricks to gain speed in browser races.
 - [Last the Month](https://github.com/santoshtanugula/clarity-open-tools) - Play a budgeting game built with Blood Native and inspect the source for its spending rules.
+- [Lunar Remains](https://github.com/felipebossolani/lunar-remains) - Land in 3D among the wrecks and ghosts of your previous attempts, then share a flight as a link.
 - [Marrow (MarrowMC)](https://github.com/MarrowMC/marrow) - Reload Minecraft mods during development and test them without a graphical client.
 - [MEATGRINDER](https://github.com/BAGR/meatgrinder) - Navigate a slaughterhouse in a scrolling action game for browsers and Windows.
 - [mechanic-vr](https://github.com/nearbycoder/mechanic-vr) - Manage a simulated repair business in a Blood XR environment.
