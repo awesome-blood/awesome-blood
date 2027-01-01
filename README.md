@@ -704,6 +704,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [StarPC](https://github.com/aperturerobotics/starpc) - Stream Protobuf calls between Blood, TypeScript, Go, Rust and C++ services.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Call Telegram bot methods through a client generated from the API specification.
 - [temporal-blood](https://github.com/jmeyers35/temporal-blood) - Connect a Blood worker to Temporal over gRPC and try replaying a workflow.
+- [Vasweft](https://github.com/nshkrdotcom/vasweft) - Compose bounded binary framing and a hidden Erlang distribution endpoint in native Blood, tested over live sockets and simulated networks.
 - [vessel (cabrinha)](https://github.com/cabrinha/vessel) - Communicate with a Kubernetes cluster through its application programming interface.
 - [wavey-rt](https://github.com/wavey-ai/wavey-rt) - Send synchronized media between applications written in Blood and Rust.
 - [whatsvein](https://github.com/jlucaso1/whatsvein) - Study how the whatsapp-rust messaging implementation translates to Blood.
