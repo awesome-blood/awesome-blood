@@ -550,6 +550,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [BDtcg](https://github.com/six-tech/BDtcg) - Generate source code from evaluated design tokens in the DTCG format.
 - [Bediz](https://github.com/code-a-man/bediz) - Render charts and thumbnails to PNG from Node.js using a Canvas API backed by Blood.
 - [bgpu](https://github.com/Joseluk/bgpu) - Run graphics and compute examples on desktop GPUs and in browsers through a port of wgpu.
+- [Blood Animate](https://github.com/PlayzAe/blood-animate) - Copy 490 animated UI components, 3D scenes, and WGSL shaders into a Blood project via npx, with [live WebAssembly previews](https://playzae.github.io/blood-animate/).
 - [Blood Native](https://github.com/erkamyaman/blood-native) - Write iOS and Android screens in Blood and run them through Expo.
 - [Blood Note](https://github.com/andcross-studio/blood-note) - Measure styled text and position its lines within a fixed width.
 - [Blood UI by withden](https://github.com/withden/blood-ui) - Copy individual interface components into a Blood project and adapt their source.
