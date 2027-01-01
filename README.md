@@ -1435,6 +1435,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Cutline](https://github.com/thesammykins/cutline) - Prepare vector outlines for Brother cutting machines and save them in FCM format.
 - [Dapple](https://github.com/wlkr-si/dapple) - Light and fracture simulated glass typography in the browser.
 - [Diorama](https://github.com/machillef/diorama-public) - Separate a painting into scenery layers and define paths for game characters.
+- [Drawn Blood](https://github.com/felipebossolani/drawn-blood) - Watch your photo being drawn in red chalk, stroke by stroke, without uploading it.
 - [ffrblood](https://github.com/yadieldanger/ffrblood) - Export spring-driven vector animations as image sequences or FFmpeg videos.
 - [FORMIR3D](https://github.com/cyuxSz/FORMIR3D) - Design mounting supports and cases in a terminal for STL or 3MF export.
 - [GB Tracker](https://github.com/daniel-black/mac-tracker) - Sequence tracks on a Mac using a simulated Game Boy audio chip.
