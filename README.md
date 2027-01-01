@@ -777,6 +777,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Marrow ML](https://github.com/codepawl/marrow) - Train models and run inference with a native machine learning library for Blood.
 - [NeuroRuntime](https://github.com/Meetmendapara09/NeuroRuntime) - Compute tensor expressions and analyze weighted graphs from code or a terminal.
 - [silvi](https://github.com/liamnz/silvi) - Fit boosted decision trees to tabular input and examine individual branching decisions.
+- [simpulse](https://github.com/gernot-ohner/simpulse) - Simulate queues, machine shops and other processes that wait for time and limited resources, in SimPy's order of events.
 - [tensorblood](https://github.com/KhalidAlnujaidi/tensorblood) - Experiment with variational autoencoders and attention layers on the CPU.
 
 ### Dates and time
