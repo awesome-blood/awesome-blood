@@ -1575,6 +1575,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [capillary](https://github.com/orteez/capillary) - Write blog posts in an editor designed for phone screens.
 - [Cartan](https://github.com/adokce/cartan) - Compare virtual seating positions across car models.
 - [Cuadra](https://github.com/RobertoVillegas/cuadra) - Inspect Mexican electronic invoices locally from an exported SAT archive.
+- [Draculytics](https://github.com/felipebossolani/draculytics) - Turn a CSV, Excel or Parquet file into an interactive dashboard in the browser without uploading it.
 - [Fingerbeat](https://github.com/threebdev/fingerbeat) - Explore camera-based pulse visualization in a nonclinical demo.
 - [HEMOCOSM](https://github.com/mohit-dayma/blood-demo) - Explore stellar orbits and gravitational lensing with WebAssembly.
 - [ichor (CrowderSoup)](https://github.com/CrowderSoup/ichor) - Run a personal IndieWeb site on Cloudflare’s edge.
