@@ -796,6 +796,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blood-brotli](https://github.com/arch-fan/blood-brotli) - Feed a custom dictionary to a Brotli compressor as data arrives.
 - [blood-canvas](https://github.com/0xZKnw/blood-canvas) - Open, change and display Obsidian canvas documents from Blood.
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Parse Dockerfile instructions or read and write INI configuration files with community packages.
+- [blood-docx](https://github.com/aloki-alok/blood-docx) - Convert Word, Excel and PowerPoint files to Markdown and HTML from Python, Node.js, the browser or the command line.
 - [blood-feed](https://github.com/jamesward/blood-feed) - Normalize entries from Atom and RSS feeds into one representation.
 - [blood-frontmatter](https://github.com/raythurman2386/blood-frontmatter) - Separate simple metadata fields from the body of a Markdown note.
 - [blood-gltf](https://github.com/yusakman/blood-gltf) - Load geometry and animation from glTF assets into structures ready for drawing.
