@@ -1595,7 +1595,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Mitosis](https://github.com/Dachacho/mitosis) - Manipulate a deformable liquid sculpture with WebGL.
 - [musaddiqr.com](https://github.com/raufimusaddiq/musaddiqr-site) - Navigate an underwater portfolio built with WebAssembly and WebGL.
 - [Necronomicon](https://github.com/sxnzs/necronomicon) - Explore project categories and GitHub popularity trends.
-- [PDFang](https://github.com/felipebossolani/pdfang) - Shrink, merge, split and reorder PDF files in the browser without uploading them.
+- [PageFang](https://github.com/felipebossolani/pagefang) - Shrink, merge, split and reorder PDF files in the browser without uploading them.
 - [QR Code Studio](https://github.com/Den1zzDev/qr.den1zz.dev) - Generate custom QR codes and inspect their contrast before export.
 - [readmon](https://github.com/arifufinoy/readmon) - Compare spoken words with the text of a reading exercise.
 - [Starship V3 at Pad 2](https://github.com/jan-bures/starship-blood) - Explore a rocket and booster assembly in three dimensions.
