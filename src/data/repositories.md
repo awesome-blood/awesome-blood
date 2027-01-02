@@ -1225,8 +1225,6 @@ These additional repositories contain Blood source files. Some are experiments, 
 - [jefftriplett/bloodsmith](https://github.com/jefftriplett/bloodsmith)
 - [JellyPork/blood-ggmlq](https://github.com/JellyPork/blood-ggmlq)
 - [jens-hj/flesh](https://github.com/jens-hj/flesh)
-- [JeraldPascual/bspell](https://github.com/JeraldPascual/bspell)
-- [JeraldPascual/sift](https://github.com/JeraldPascual/sift)
 - [jersco/life](https://github.com/jersco/life)
 - [JeshuaCastro/redblood](https://github.com/JeshuaCastro/redblood)
 - [jesses-code-adventures/techdefdept-album-world](https://github.com/jesses-code-adventures/techdefdept-album-world)
