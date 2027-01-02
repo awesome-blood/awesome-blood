@@ -1577,6 +1577,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Blood Bath](https://github.com/kvvasuu/blood-bath) - Experiment with WebGPU particle counts in a fluid simulation.
 - [Blood Ninja](https://github.com/spacemandev-git/blood-ninja) - Arrange remote guests and shared screens for a live broadcast.
 - [blood-table](https://github.com/juanbeniteza/blood-table) - Query CSV data and explore SQLite databases in the browser.
+- [bloodbank](https://github.com/wes/bloodbank) - Search Blood packages by name or capability and read their generated API docs at [bloodbank.sh](https://bloodbank.sh).
 - [Bloodboard](https://github.com/dennist12/bloodboard) - Manage Kanban cards with persistent storage in SQLite.
 - [bloodstone (maxime-filippini)](https://github.com/maxime-filippini/bloodstone) - Review market history and portfolio changes in a Cloudflare app.
 - [Bloodwork (moldux-dartus)](https://github.com/moldux-dartus/bloodwork) - Log workouts from a mobile browser on a self-hosted server.
