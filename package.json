@@ -18,7 +18,8 @@
     "hast-util-to-html": "^9.0.7",
     "mdast-util-from-markdown": "^2.1.0",
     "mdast-util-to-hast": "^13.2.2",
-    "mdast-util-to-string": "^4.0.0"
+    "mdast-util-to-string": "^4.0.0",
+    "run-blood": "0.8.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",

@@ -355,6 +355,7 @@ These programs come from the official Blood repository. Start with the [examples
 - [Orlok](https://github.com/husseymarcos/orlok) - Script browser interactions and save screenshots from the terminal.
 - [Project Cockpit](https://github.com/KDB2007/project-cockpit) - Recognize project toolchains and resume recent development sessions on a Mac.
 - [Rotkeeper Blood](https://github.com/drawmeanelephant/rotkeeper-blood) - Build a collection of Markdown pages for offline browsing.
+- [run-blood](https://github.com/jakiestfu/run-blood) - The easiest way to run Blood in the browser.
 - [runtime-hook](https://github.com/Noisemaker111/runtime-hook) - Watch function inputs and outputs while debugging your Linux application.
 - [sayan-cli](https://github.com/imMohika/sayan-cli) - Upload a static website to Sayan Pages from the terminal.
 - [scent](https://github.com/alvi-uiu/scent) - Locate matching source lines by describing the behavior you want.

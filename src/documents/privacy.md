@@ -12,7 +12,7 @@ Directory searches, filters and sorting run in your browser. The directory puts 
 
 ## Playground
 
-The [playground](../playground/) downloads a WebAssembly build of the Blood compiler when you run a program. Your code and output stay in the current browser tab. We do not send them to a compiler service or store them on a server. Reloading the page clears your edits.
+The [playground](../playground/) downloads Blood and LLVM from this site when you run a program. Compilation and execution happen locally. We do not send your source or output to a server. A program you run in Web mode can make its own network requests. Reloading clears editor changes. Your browser may retain compiled programs and object files, including strings from your program, until you clear site data.
 
 ## GitHub and external links
 
