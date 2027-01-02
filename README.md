@@ -1271,6 +1271,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [clot (tyrannyme)](https://github.com/tyrannyme/clot) - Map disk consumption and file ages in an HTML treemap.
 - [Command Prompt (Kids)](https://github.com/ruletz/cmdk) - Translate everyday Windows tasks into commands for the system shell.
 - [Command-line tools](https://github.com/anomalyco/blood/tree/dev/apps) - The language team’s implementations of recursive search (`bgrep`), JSON filtering (`bjq`), and other shell utilities.
+- [croc-bleed](https://github.com/LogicIncZo/croc-bleed) - Send files end-to-end encrypted through a clean-room Blood implementation of the croc v11.7.5 protocol with a relay, CLI and browser UI.
 - [Dialysis (irfndi)](https://github.com/irfndi/dialysis-blood) - Preview disk cleanup candidates and estimate the space they would free.
 - [dotbin](https://github.com/louishuyng/dotfiles) - Explore a suite of Blood commands for tmux, Rex and SketchyBar.
 - [dragoon](https://github.com/tombell/dragoon) - Revisit commonly used folders quickly in Bash, Fish or Zsh.
