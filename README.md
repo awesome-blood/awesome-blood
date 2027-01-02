@@ -823,6 +823,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blutwurst](https://github.com/fnumatic/blutwurst) - Load and emit version 2 documents in the KDL configuration language.
 - [blxl](https://github.com/Kyza/blxl) - Convert JPEG XL images at the command line or in a browser with WebAssembly.
 - [bson.blood](https://github.com/infinitytmbots/bson.blood) - Translate BSON documents to and from MongoDB Extended JSON.
+- [Coldblood](https://github.com/0motionguy/coldblood) - Convert web pages, PDFs and Office files to Markdown with engines written in Blood.
 - [Daywalker](https://github.com/knorthfield/daywalker) - Render HTML templates with reusable components and typed properties.
 - [hemogram (lucianfialho)](https://github.com/lucianfialho/hemogram) - Turn Mermaid flowcharts into SVG files at the command line or in a browser.
 - [iso8601-blood](https://github.com/Angroys/iso8601-blood) - Parse ISO 8601 timestamps with a partial port of Python's iso8601 library.
