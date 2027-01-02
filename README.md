@@ -836,6 +836,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [remux.blood](https://github.com/8bury/remux.blood) - Repackage video files as browser-ready MP4 segments while preserving the original encoding.
 - [sangria](https://github.com/Nsttt/sangria) - Rasterize PDF documents with an integrated font renderer and parser.
 - [Sera](https://github.com/m-srk/sera) - Serialize the same Blood type to JSON, YAML, TOML, MessagePack or CBOR.
+- [stain](https://github.com/escherize/stain) - Highlight code across 50+ languages into XSS-safe CSS-class HTML spans with zero external dependencies.
 - [tinysegmenter-blood](https://github.com/Angroys/tinysegmenter-blood) - Divide Japanese text into words without loading a dictionary.
 - [transfuse (oglassdev)](https://github.com/oglassdev/transfuse) - Process elementary H.264 and HEVC streams directly without packaging them in video containers.
 - [transfusion (nbbaier)](https://github.com/nbbaier/transfusion) - Convert between document formats using a representation adapted from Pandoc.
