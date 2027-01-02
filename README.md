@@ -295,7 +295,9 @@ These programs come from the official Blood repository. Start with the [examples
 - [bleet](https://github.com/maria-rcks/bleet) - Assign jobs according to available memory and processor capacity across workers.
 - [Blood blog template](https://github.com/nbellocam/blood-blog-template) - Automate publishing a Markdown blog to Firebase or GitHub Pages.
 - [Blood License](https://github.com/realjesset/blood-license) - Manage offline activation and expiry dates for macOS application licenses.
+- [Blood NativeCheck](https://github.com/Villgrim-Blood/blood-nativecheck) - Check whether literal native source paths declared in Blood manifests exist before building.
 - [Blood Sandbox](https://github.com/olostep-api/blood-sandbox) - Try Blood programs and run tests in an isolated workspace with a browser playground.
+- [Blood Sentinel](https://github.com/Villgrim-Blood/blood-sentinel) - Compare declared package permissions and lockfile provenance with a reviewed baseline before a release.
 - [blood-bank (gcole14)](https://github.com/gcole14/blood-bank) - Inspect the permissions a Blood project requests before building it from GitHub.
 - [blood-docs](https://github.com/juanbeniteza/blood-docs) - Search Markdown manuals locally and preview changes on save.
 - [blood-hook](https://github.com/juanbeniteza/blood-hook) - Inspect incoming webhook payloads and resend them to a development server.
@@ -931,7 +933,9 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blood-spec-conformance](https://github.com/Folch/blood-spec-conformance) - Compare the compiler’s ownership decisions against examples from the Blood specification.
 - [blood-testcontainers](https://github.com/jamesward/blood-testcontainers) - Start Docker containers for integration tests, wait for readiness, and remove them after each test.
 - [blood-tla](https://github.com/BeLazy167/blood-tla) - Investigate TLA+ models with a checker implemented in Blood.
+- [BloodDocGate](https://github.com/Villgrim-Blood/blood-docgate) - Check Blood examples in Markdown and documentation comments against pinned compiler releases.
 - [Bloodleaks](https://github.com/betterleaks/bloodleaks) - Check your repository for accidental disclosures using a port of Betterleaks.
+- [BloodSARIF](https://github.com/Villgrim-Blood/blood-sarif) - Convert Blood check and lint JSON diagnostics into SARIF reports for CI.
 - [bloodwitness](https://github.com/luispfreitas/bloodwitness) - Explore how SQLite transactions interleave and save reproducible test cases.
 - [bloodwork (cesarh1094)](https://github.com/cesarh1094/bloodwork) - Introduce mutations to see which defects a TypeScript suite overlooks.
 - [bloodwork (gothammm)](https://github.com/gothammm/bloodwork) - Report how much Blood source code a test suite exercises.
@@ -1766,6 +1770,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Blood benchmarks](https://github.com/anomalyco/blood-benchmarks) - Reproduce cross-language benchmarks and inspect the inputs, methodology, and raw measurements.
 - [blood-vnni](https://github.com/jonkpub/blood-vnni) - Compare scalar dot products with AVX-VNNI byte operations.
 - [Bloodforge (luciaans)](https://github.com/luciaans/Bloodforge) - Load-test HTTP endpoints, compare latency across runs and set thresholds for continuous integration.
+- [BloodGauge](https://github.com/Villgrim-Blood/bloodgauge) - Verify benchmark outputs against an independent oracle before comparing execution times across compiler versions.
 - [Bloody by blockgameentity](https://github.com/blockgameentity/Bloody) - Study Blood kernels for texture processing and shader translation in a Linux compatibility layer.
 - [cleverNet HTTP benchmarks](https://github.com/cleverlang/clevernet) - Compare HTTP request handlers in Blood with implementations in other languages.
 - [Compiler source](https://github.com/anomalyco/blood/tree/dev/compiler) - Follow the self-hosted compiler from parsing through ownership checks to code generation.
