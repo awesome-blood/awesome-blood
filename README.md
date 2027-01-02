@@ -378,6 +378,7 @@ These programs come from the official Blood repository. Start with the [examples
 - [bh](https://github.com/maria-rcks/bh) - Read GitHub metadata in the terminal and pass unsupported commands to gh.
 - [bit](https://github.com/maria-rcks/bit) - Use a Linux Git client that delegates network requests to Git.
 - [blab](https://github.com/JoeIaquinto/blab) - Work with GitLab repositories through a Blood implementation of glab.
+- [Bleed-Git](https://github.com/duketopceo/bleed-git) - Run Git commands against repositories with a Git-compatible version control engine written in Blood.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - Inspect local patches, earlier commits and GitHub reviews together.
 - [Blood Secret Scanner](https://github.com/jonathancruzate/blood-secret-scanner) - Find possible secrets before a push and report their locations without printing the values.
 - [bloodhook](https://github.com/wezter96/bloodhook) - Use existing Lefthook rules to trigger scripts during Git operations.
