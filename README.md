@@ -457,6 +457,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [djugular](https://github.com/joshuadavidthomas/djugular) - Explore how an experimental Django port translates a Python framework into Blood.
 - [dreyri](https://github.com/aoprisan/dreyri) - Synchronize browser tabs through application state held on the server.
 - [fasttp](https://github.com/PhrolovaMoe/fasttp) - Try a Blood web framework with an integrated experimental HTTPS server.
+- [FeatBit Blood Server SDK](https://github.com/featbit/blood-autopilot) - Evaluate feature flags locally in a Blood service and stream rule changes over WebSocket.
 - [graphql-blood](https://github.com/bl42/graphql-blood) - Serve a GraphQL schema over HTTP and batch resolver requests with DataLoader.
 - [graphql.blood](https://github.com/cjanietz/graphql.blood) - Read GraphQL schemas and queries into structures an application can inspect.
 - [Heme](https://github.com/carlosxfelipe/heme) - Generate an OpenAPI specification at compile time from typed HTTP handlers.
