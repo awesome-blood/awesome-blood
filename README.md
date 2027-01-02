@@ -913,7 +913,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 ## Testing and verification
 
 - [birdOS verification models](https://github.com/danielbuva/birdOS) - Examine how Blood models test emulator installation and removal under simulated power failures.
-- [Blood Oath](https://github.com/komplexkonjugat/blood-oath) - Check contracts on compiled Blood functions and inspect counterexamples when a contract fails.
+- [Bloath](https://github.com/komplexkonjugat/bloath) - Formally prove contracts and optimized rewrites on Blood functions with a 620-line pure-Blood proof kernel and machine-code validation.
 - [blood_faker](https://github.com/Punit-Choudhary/blood_faker) - Generate repeatable fixtures for people, addresses and companies from a seed.
 - [blood-actionlint](https://github.com/yuseferi/blood-actionlint) - Check GitHub Actions workflow definitions locally using familiar actionlint diagnostics.
 - [blood-anything (0xCydral)](https://github.com/0xCydral/blood-anything) - Check an agent’s Blood implementation against known input and output pairs.
