@@ -743,6 +743,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Durable](https://github.com/notationlabs/durable) - Coordinate persistent workflows and shared state between TypeScript and Blood.
 - [libwayland-blood](https://github.com/spinualexandru/libwayland-blood) - Implement either side of Wayland with Linux cursor and EGL support.
 - [mesa-blood](https://github.com/theoparis/mesa-blood) - Study how an OpenGL driver handles ninth-generation Intel graphics on Linux.
+- [Plasmaflow](https://github.com/ctrlaltship/plasmaflow) - Resume durable workflows after a worker restarts by replaying recorded step results.
 - [procnet](https://github.com/ebastos/blood-procnet) - Connect TCP sockets to the processes that own them on macOS and Linux.
 - [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) - Define persistent tasks and stateful objects for the Restate runtime.
 - [spinalcord](https://github.com/vasanthsreeram/spinalcord) - Provide reusable services and scheduled callbacks to application plugins.
