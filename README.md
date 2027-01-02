@@ -1703,6 +1703,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [sandtype](https://github.com/fedeya/sandtype) - Vary your typing cadence to avoid attracting a keystroke-sensitive worm.
 - [Santa vs Everybody](https://github.com/nathanqueme/santa-vs-everybody) - Play a [3D boxing game](https://santa-vs-everybody.vercel.app/) and see how the code handles character poses, collisions, and camera movement.
 - [Scarab Thief](https://github.com/tylerfloyd/scarab-thief) - Outwit mummies with traps as floors collapse in randomly generated tombs.
+- [SEV0](https://github.com/felipebossolani/sev0) - Defend six services from falling alerts in a browser arcade game that writes your postmortem.
 - [Sístole](https://github.com/felipebossolani/sistole) - Steer a nanoship up an artery in a browser game whose current and shots follow a heartbeat.
 - [Sky Relay](https://github.com/nearbycoder/sky-relay) - Jump between platforms to set routes for flying couriers.
 - [Snapshot Safari](https://github.com/jay2jp/blood-safari) - Learn controller aiming and focus by taking wildlife pictures in a simulated safari.
