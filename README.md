@@ -1237,6 +1237,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [bloodmpeg](https://github.com/HarjjotSinghh/bloodmpeg) - Resize video frames or cut an MP4 down to a shorter clip.
 - [BloodPDF (ikurotime)](https://github.com/ikurotime/blood-pdf) - Convert individual pages of a PDF to bitmap images in a terminal.
 - [bloodpints](https://github.com/edmundmiller/bloodpints) - Inspect transcription data in BAM files with a Blood port of PINTS.
+- [bloodpressure](https://github.com/naturalmoods/bloodpressure) - Check memory pressure on Linux and find idle AI coding agents to close.
 - [Bloodprint](https://github.com/Sheraff/bloodprint) - Compute fingerprints for local audio recordings in the format AcoustID expects.
 - [Bloodstream (Wibias)](https://github.com/Wibias/bloodstream) - Open live broadcasts on Twitch, Kick or YouTube from a Windows prompt.
 - [Bloodtag](https://github.com/Sheraff/bloodtag) - Save audio metadata and embedded artwork details in a JSON report.
