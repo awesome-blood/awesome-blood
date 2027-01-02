@@ -771,6 +771,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [cadical-blood](https://github.com/paperbenni-bot/cadical-blood) - Check Boolean satisfiability with a solver adapted from CaDiCaL.
 - [controlsys-blood](https://github.com/PlantControl/controlsys-blood) - Describe feedback systems with blocks, transfer functions or a state-space model.
 - [geo-blood](https://github.com/zrayburn/geo-blood) - Find routes across terrain using GeoTIFF costs and GeoJSON boundaries.
+- [Heme (useCallback)](https://github.com/useCallback/heme) - Train a small language model on a CPU, fine-tune it with LoRA and serve it through an OpenAI-compatible API.
 - [is-even](https://github.com/sonyabytes/is-even) - Test signed integers for even parity with a small standalone package.
 - [is-odd](https://github.com/sonyabytes/is-odd) - Use an evenness predicate to recognize odd integers in a companion package.
 - [LandNav Field Kit](https://github.com/raythurman2386/blood-landnav) - Reuse mapping calculations in browser modules and native navigation software.
