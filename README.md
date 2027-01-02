@@ -320,6 +320,7 @@ These programs come from the official Blood repository. Start with the [examples
 - [bpip](https://github.com/tryalan-ai/bpip) - Try a pip alternative that resolves dependencies and installs Python wheels.
 - [bspell](https://github.com/JeraldPascual/bspell) - Check spelling across source code, comments, and Markdown files with camelCase and snake_case splitting.
 - [bwatch](https://github.com/AzrielTheHellrazor/bwatch) - Run a command automatically when a watched file changes.
+- [carapace](https://github.com/tedin7/carapace) - Inspect Android APK, Binary XML (AXML) and DEX headers statically in pure Blood without FFI or host capabilities.
 - [clingore](https://github.com/mateuszradomski/clingore) - Run, lint and format clingo logic programs.
 - [coagulate](https://github.com/knorthfield/coagulate) - Publish a folder of Markdown documents as a static site.
 - [compute](https://github.com/Noisemaker111/compute) - Submit compilation and GPU workloads to workers and follow their output.
@@ -353,6 +354,8 @@ These programs come from the official Blood repository. Start with the [examples
 - [nephrit](https://github.com/pmqueiroz/nephrit) - Export shared design values as CSS, SCSS, JSON or TypeScript.
 - [Notation Deploy](https://github.com/notationlabs/notation) - Define infrastructure and application deployments in the same Blood project.
 - [Orlok](https://github.com/husseymarcos/orlok) - Script browser interactions and save screenshots from the terminal.
+- [parity](https://github.com/tedin7/parity) - Audit UI components and design tokens for visual parity across rendered views in pure Blood.
+- [pharos](https://github.com/tedin7/pharos) - Run Lighthouse-compatible performance, accessibility and SEO audits from a Blood CLI, WebAssembly module or MCP server.
 - [Project Cockpit](https://github.com/KDB2007/project-cockpit) - Recognize project toolchains and resume recent development sessions on a Mac.
 - [Rotkeeper Blood](https://github.com/drawmeanelephant/rotkeeper-blood) - Build a collection of Markdown pages for offline browsing.
 - [runtime-hook](https://github.com/Noisemaker111/runtime-hook) - Watch function inputs and outputs while debugging your Linux application.
@@ -361,13 +364,16 @@ These programs come from the official Blood repository. Start with the [examples
 - [Scent of Blood](https://github.com/blood-grimoire/scent-of-blood) - Locate potential secrets in piped text by line and column while keeping matched values out of the report.
 - [sekans](https://github.com/bilalbayram/sekans) - Inspect iOS Simulator screens and compare successive interface states.
 - [Slice](https://github.com/Artemis-Development-Group/slice) - Convert Android module descriptions into build instructions for Ninja.
+- [stallwatch](https://github.com/tedin7/stallwatch) - Supervise Linux commands with progress-aware stall detection and collect process diagnostics before terminating hung runs.
 - [Sweep](https://github.com/iarmankhan/sweep) - Find large build outputs and caches on macOS and Linux.
 - [systemd-build](https://github.com/aleksrutins/systemd-build) - Automate repository builds on Linux with dedicated systemd units.
+- [tardigrade (tedin7)](https://github.com/tedin7/tardigrade) - Monitor slow queries and slow pages on PostgreSQL, ClickHouse, MongoDB and Redis over read-only SSH connections.
 - [Terminal Launcher MCP](https://github.com/Vyeche/TerminalLauncher) - List saved terminal sessions and open a named session through an experimental MCP server.
 - [Thermite](https://github.com/anomalyco/thermite) - Preview infrastructure changes from a TypeScript configuration and resume an interrupted deployment.
 - [Thorn](https://github.com/anomalyco/thorn) - Try a tool from a JavaScript recipe before adding it to your PATH.
 - [tower](https://github.com/mryan-3/tower) - Open and stop local services from a city map of running processes.
 - [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) - Manage Python dependencies through a port of the uv package manager.
+- [valet](https://github.com/tedin7/valet) - Allocate Google Colab GPUs and reconcile orphaned sessions through a Blood state machine.
 - [Vampire (voidwell-dev)](https://github.com/voidwell-dev/vampire) - Identify the process occupying a port and locate idle development servers.
 - [venule (ojwow)](https://github.com/ojwow/venule) - Review replica changes for Kubernetes deployments from a Linux desktop.
 - [WikiD](https://github.com/t0dorakis/wikid) - Search and lint Markdown records of design decisions and experiments in a repository.
@@ -453,6 +459,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [BSignalR](https://github.com/six-tech/BSignalR) - Connect to SignalR services or implement a hub that works with ASP.NET Core.
 - [bsoup](https://github.com/dallas-ng/bsoup) - Search and edit HTML and XML trees using a port of Beautiful Soup and its CSS selector engine.
 - [caramel](https://github.com/RayenTellissy/caramel) - Document a set of typed request handlers with a generated OpenAPI specification.
+- [corrente](https://github.com/tedin7/corrente) - Read, search and update Miniflux v1 feed entries through a REST client built on Blood's HTTP service interface.
 - [distilled-blood](https://github.com/nicu-chiciuc/distilled-blood) - Access keys and values in Cloudflare Workers storage through typed requests.
 - [djugular](https://github.com/joshuadavidthomas/djugular) - Explore how an experimental Django port translates a Python framework into Blood.
 - [dreyri](https://github.com/aoprisan/dreyri) - Synchronize browser tabs through application state held on the server.
@@ -471,11 +478,14 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [PostShiba for Blood](https://github.com/postshiba/postshiba-blood) - Exercise email sending code against a local PostShiba stub before connecting to the API.
 - [Rain](https://github.com/abradburne/rain) - Generate typed HTTP endpoints and migration scripts from a SQLite database.
 - [Redtag](https://github.com/rian-dolphin/redtag) - Respond to htmx requests with server-rendered portions of a page.
+- [setaccio-html](https://github.com/tedin7/setaccio-html) - Extract main content, Markdown, tables and metadata deterministically from HTML in pure Blood with no dependencies.
+- [sonora](https://github.com/tedin7/sonora) - Encode Gemini Live API wire messages, manage hibernate/resume state and track session budgets without host I/O.
 - [type-o](https://github.com/oorestisime/type-o) - Switch between AI providers while keeping the same model request interface.
 - [uap-blood](https://github.com/Siemko/uap-blood) - Parse an HTTP user agent header to identify its browser, platform and device.
 - [Vein by lednhatkhanh](https://github.com/lednhatkhanh/vein) - Define HTTP endpoints with explicit capabilities, WebSockets and streaming responses.
 - [Vein HTTP](https://github.com/psnwd/vein) - Combine typed routes with middleware and stream updates over WebSockets or server-sent events.
 - [vena (ricki-io)](https://github.com/ricki-io/vena) - Describe accepted input and authorization requirements alongside each API endpoint.
+- [vetro](https://github.com/tedin7/vetro) - Render light and dark SSR pages with XSS-safe HTML components and JSON-LD guide helpers in pure Blood.
 - [vitals](https://github.com/cabrinha/vitals) - Export OpenTelemetry traces, metrics, and logs over HTTP using Protobuf or JSON.
 - [workers-blood](https://github.com/slovakian/workers-blood) - Compile Blood for Cloudflare Workers and generate RPC bindings from WIT definitions.
 
@@ -499,7 +509,6 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blood-hnsw](https://github.com/adonm/blood-hnsw) - Look up neighboring vectors using HNSW and vectorized distance comparisons.
 - [blood-hyperloglog](https://github.com/seiflotfy/blood-hyperloglog) - Count unique values approximately without keeping a full set in memory.
 - [blood-jobs](https://github.com/danieljohnmorris/blood-jobs) - Enqueue background work in the same transaction as the database change that triggers it.
-- [blood-mongo](https://github.com/tedin7/blood-mongo) - Try BSON operations and MongoDB queries with an experimental client lacking TLS.
 - [blood-mssql](https://github.com/culpritsql/blood-mssql) - Stream rows from SQL Server or bulk-load a table using TDS 8.0.
 - [blood-objstore](https://github.com/seiflotfy/blood-objstore) - Write objects conditionally through a common interface for disk and cloud storage.
 - [blood-pgkit](https://github.com/ericfode/blood-pgkit) - Check PostgreSQL schemas against generated types and share connections across queries.
@@ -530,8 +539,10 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Iceblood](https://github.com/nicosuave/iceblood) - Query Apache Iceberg tables directly from object storage with SQL.
 - [linq-blood-lang](https://github.com/dzmitrys-dev/linq-blood-lang) - Compose typed queries for SQLite and PostgreSQL using familiar LINQ operations.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Use connection pools and transactions when working with MongoDB replica sets.
+- [monolito](https://github.com/tedin7/monolito) - Query MongoDB and encode BSON 1.1 in pure Blood, using unaudited pre-alpha cryptography for SCRAM and without TLS.
 - [normie](https://github.com/fishyrene/normie) - Use typed records to describe tables, follow relationships and migrate schemas.
 - [nuthatch-blood](https://github.com/nuthatch-org/nuthatch-blood) - Save Ethereum transfers and swaps in SQLite tables or delimited text files.
+- [pgcblock](https://github.com/tedin7/pgcblock) - Compress PostgreSQL external storage columns into BCBLK2 micro-blocks and compute additive BLAKE3 multiset hashes in pure Blood.
 - [pkg/arrow](https://github.com/anomalyco/blood/tree/dev/pkg/arrow) - Work with Apache Arrow arrays, slice them without copying, and exchange record batches.
 - [pkg/parquet](https://github.com/anomalyco/blood/tree/dev/pkg/parquet) - Read selected columns from Parquet files and skip row groups using their statistics.
 - [pkg/sql](https://github.com/anomalyco/blood/tree/dev/pkg/sql) - Map query results to structs and switch between SQLite and PostgreSQL through service layers.
@@ -685,6 +696,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [bloodycord](https://github.com/fishyrene/bloodycord) - Respond to Discord events and slash commands in a bot.
 - [bquic](https://github.com/deepso7/bquic) - Explore QUIC state transitions independently of the UDP socket layer.
 - [btorrent](https://github.com/nexxeln/btorrent) - Integrate torrent downloads from magnet links, trackers or HTTP sources.
+- [bussola](https://github.com/tedin7/bussola) - Encode RFC 1035 DNS packets, build RFC 8484 DoH queries and diagnose SPF, DMARC and DKIM records with a WebAssembly target.
 - [capnp-blood](https://github.com/Hebilicious/capnp-blood) - Serialize messages and issue peer-to-peer RPCs with Cap'n Proto.
 - [connect-blood](https://github.com/j4mesim/connect-blood) - Produce Connect service implementations and client types from protocol buffer definitions.
 - [datadog-api-blood](https://github.com/jimmystridh/datadog-api-blood) - Configure monitors and alert rules through Datadog service endpoints.
@@ -705,6 +717,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood) - Use HTTP to write records to S2 and consume the resulting streams.
 - [Sanguicord](https://github.com/orkuhh/sanguicord) - Build Discord bot handlers with typed events and consult the API reference offline.
 - [sentry-blood](https://github.com/rahulchhabria/sentry-blood) - Report exceptions from an application to Sentry through a community client.
+- [squillo](https://github.com/tedin7/squillo) - Send encrypted Web Push notifications using RFC 8291 aes128gcm and RFC 8292 VAPID in pure Blood (unaudited pre-alpha cryptography).
 - [StarPC](https://github.com/aperturerobotics/starpc) - Stream Protobuf calls between Blood, TypeScript, Go, Rust and C++ services.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Call Telegram bot methods through a client generated from the API specification.
 - [temporal-blood](https://github.com/jmeyers35/temporal-blood) - Connect a Blood worker to Temporal over gRPC and try replaying a workflow.
@@ -736,6 +749,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Bloodstream (voidfab)](https://github.com/voidfab/bloodstream) - Connect Blood parsers and codecs to sockets, video streams and macOS audio devices.
 - [BloodVM](https://github.com/Deepam02/bloodvm) - Boot Linux guests with a virtual machine monitor that accepts Firecracker configuration files.
 - [bwl](https://github.com/ribelo/bwl) - Derive Wayland interfaces from protocol descriptions for clients and display servers.
+- [capsula](https://github.com/tedin7/capsula) - Isolate Linux processes using mount namespaces, irreversible capability drops, UID/GID switching and clean execve calls.
 - [Casket](https://github.com/anomalyco/casket) - Start each native build in a clean environment from code or a terminal.
 - [cicatrix](https://github.com/elcoosp/cicatrix) - Cache dependent computations and trace which queries run again after an input changes.
 - [clot (consolelabs)](https://github.com/consolelabs/clot) - Record a task's execution so its progress can be replayed later.
@@ -745,6 +759,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [mesa-blood](https://github.com/theoparis/mesa-blood) - Study how an OpenGL driver handles ninth-generation Intel graphics on Linux.
 - [procnet](https://github.com/ebastos/blood-procnet) - Connect TCP sockets to the processes that own them on macOS and Linux.
 - [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) - Define persistent tasks and stateful objects for the Restate runtime.
+- [sigillo](https://github.com/tedin7/sigillo) - Restrict Linux process filesystem and network access through Landlock LSM (ABI v1–v6) bindings.
 - [spinalcord](https://github.com/vasanthsreeram/spinalcord) - Provide reusable services and scheduled callbacks to application plugins.
 - [Strata](https://github.com/OneNoted/blood-strata) - Record sensor data on NOR flash and test recovery with simulated power cuts.
 - [Tardigrade](https://github.com/clavia-labs/tardigrade) - Experiment with durable workflows and actors using the counter and agent examples.
@@ -775,7 +790,9 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [is-odd](https://github.com/sonyabytes/is-odd) - Use an evenness predicate to recognize odd integers in a companion package.
 - [LandNav Field Kit](https://github.com/raythurman2386/blood-landnav) - Reuse mapping calculations in browser modules and native navigation software.
 - [Marrow ML](https://github.com/codepawl/marrow) - Train models and run inference with a native machine learning library for Blood.
+- [monocle](https://github.com/tedin7/monocle) - Query Left to Solve, LTS Wiki and the rare-diseases drug-repurposing knowledge graph in pure Blood with no host capabilities.
 - [NeuroRuntime](https://github.com/Meetmendapara09/NeuroRuntime) - Compute tensor expressions and analyze weighted graphs from code or a terminal.
+- [pinch](https://github.com/tedin7/pinch) - Verify numeric claims using exact rational interval arithmetic and polynomials in pure Blood.
 - [silvi](https://github.com/liamnz/silvi) - Fit boosted decision trees to tabular input and examine individual branching decisions.
 - [simpulse](https://github.com/gernot-ohner/simpulse) - Simulate queues, machine shops and other processes that wait for time and limited resources, in SimPy's order of events.
 - [tensorblood](https://github.com/KhalidAlnujaidi/tensorblood) - Experiment with variational autoencoders and attention layers on the CPU.
@@ -788,6 +805,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 
 ### File formats and text
 
+- [accento](https://github.com/tedin7/accento) - Normalize Unicode strings with NFD decomposition and fold text for accent-insensitive search in pure Blood.
 - [bgzip](https://github.com/smrdotgg/bgzip) - Process independent chunks of gzip and Zstandard streams in parallel.
 - [Bi18n](https://github.com/six-tech/Bi18n) - Render multilingual application messages from Unicode MessageFormat 2 templates.
 - [Bigatoken](https://github.com/bhavnicksm/bigatoken) - Split text into byte-level tokens using a learned list of merges.
@@ -806,11 +824,9 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blood-jsonschema](https://github.com/NusretOzates/blood-jsonschema) - Check a schema and its JSON instances against draft 2020-12 rules.
 - [blood-lib-tokenizer](https://github.com/sankalpmukim/blood-lib-tokenizer) - Convert text to token IDs using the cl100k_base encoding.
 - [blood-markdown](https://github.com/0xZKnw/blood-markdown) - Build an index of tags, headings and linked notes in an Obsidian vault.
-- [blood-nfd](https://github.com/tedin7/blood-nfd) - Normalize Unicode strings by separating composed characters into canonical parts.
 - [blood-pdf (luisfelipeluis49)](https://github.com/luisfelipeluis49/blood-pdf) - Generate PDF documents from styled HTML in a WebAssembly runtime without launching a browser.
 - [blood-pdf (prasdud)](https://github.com/prasdud/blood-pdf) - Recover embedded text from PDF documents as UTF-8 strings.
 - [blood-safetensors](https://github.com/0xZKnw/blood-safetensors) - Inspect Safetensors files and stream model weights too large to load together.
-- [blood-sentencepiece](https://github.com/tedin7/blood-sentencepiece) - Read SentencePiece Unigram models and tokenize multilingual input in Blood.
 - [blood-subtitle](https://github.com/Sepinz/blood-subtitle) - Shift caption timings and translate between WebVTT and SRT files.
 - [blood-tokenizers](https://github.com/0xZKnw/blood-tokenizers) - Use a downloaded Hugging Face tokenizer to process text offline.
 - [blood-woff](https://github.com/adonm/blood-woff) - Recover OpenType data from compressed web fonts in either WOFF format.
@@ -823,22 +839,32 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blutwurst](https://github.com/fnumatic/blutwurst) - Load and emit version 2 documents in the KDL configuration language.
 - [blxl](https://github.com/Kyza/blxl) - Convert JPEG XL images at the command line or in a browser with WebAssembly.
 - [bson.blood](https://github.com/infinitytmbots/bson.blood) - Translate BSON documents to and from MongoDB Extended JSON.
+- [calco](https://github.com/tedin7/calco) - Read and convert DXF, STL, Wavefront OBJ, dBASE DBF and RTF files in pure Blood with a WebAssembly target.
+- [ceralacca](https://github.com/tedin7/ceralacca) - Parse ASN.1 DER/BER, unwrap nested CMS/PKCS#7 (.p7m) envelopes and inspect X.509 v3 certificates structurally without signature verification.
 - [Daywalker](https://github.com/knorthfield/daywalker) - Render HTML templates with reusable components and typed properties.
 - [hemogram (lucianfialho)](https://github.com/lucianfialho/hemogram) - Turn Mermaid flowcharts into SVG files at the command line or in a browser.
 - [iso8601-blood](https://github.com/Angroys/iso8601-blood) - Parse ISO 8601 timestamps with a partial port of Python's iso8601 library.
 - [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood) - Test JSON input for conformance with a 2020-12 schema.
 - [jxl.blood](https://github.com/jfalava/jxl.blood) - Produce compressed JPEG XL images using a shell command or browser module.
+- [lastra](https://github.com/tedin7/lastra) - Read DICOM Part 10 files, render window/level RGBA views and strip PHI tags in pure Blood (not a medical device).
 - [libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood) - Parse local phone numbers and format them for international use.
+- [libretto](https://github.com/tedin7/libretto) - Build and inspect EPUB 2.0/3.0 books and convert Markdown manuscripts to EPUB in pure Blood.
 - [lingua-blood](https://github.com/JonasDoesThings/lingua-blood) - Detect which of 76 languages a text sample most likely uses.
 - [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) - Compare token sequences produced by compatible offline encoders in Rust and Blood.
+- [netexpress](https://github.com/tedin7/netexpress) - Convert NeTEx public transport timetables into GTFS feeds from a pure Blood library or command-line tool.
 - [Parla for Blood](https://github.com/parlajs/parla-blood) - Generate typed message functions from ICU or MessageFormat 2 translations.
 - [partial_json](https://github.com/satyakwok/partial_json) - Inspect incomplete JSON values as chunks arrive over a stream.
+- [pellicola](https://github.com/tedin7/pellicola) - Inspect and losslessly strip EXIF, IPTC and XMP metadata from JPEG, PNG and WebP files with a WebAssembly target.
 - [remux.blood](https://github.com/8bury/remux.blood) - Repackage video files as browser-ready MP4 segments while preserving the original encoding.
 - [sangria](https://github.com/Nsttt/sangria) - Rasterize PDF documents with an integrated font renderer and parser.
 - [Sera](https://github.com/m-srk/sera) - Serialize the same Blood type to JSON, YAML, TOML, MessagePack or CBOR.
+- [sillaba](https://github.com/tedin7/sillaba) - Tokenize multilingual input with SentencePiece Unigram models such as XLM-RoBERTa, E5 and BGE-M3 in pure Blood.
+- [striscia](https://github.com/tedin7/striscia) - Encode EAN-13, EAN-8, UPC-A, Code 128 and GS1-128 barcodes to SVG or bitmap output with a WebAssembly target.
 - [tinysegmenter-blood](https://github.com/Angroys/tinysegmenter-blood) - Divide Japanese text into words without loading a dictionary.
+- [torchio](https://github.com/tedin7/torchio) - Generate PDF 1.7 documents, crop MediaBox bounds losslessly, strip metadata and decode ToUnicode CMaps with a WebAssembly target.
 - [transfuse (oglassdev)](https://github.com/oglassdev/transfuse) - Process elementary H.264 and HEVC streams directly without packaging them in video containers.
 - [transfusion (nbbaier)](https://github.com/nbbaier/transfusion) - Convert between document formats using a representation adapted from Pandoc.
+- [tratto](https://github.com/tedin7/tratto) - Vectorize raster images into SVG or ASCII DXF contours using color quantization, RDP simplification and Bezier smoothing.
 - [uuid](https://github.com/superintelligenceco/uuid) - Create and read several UUID versions, ULIDs and NanoIDs without heap allocation.
 - [uuix-blood](https://github.com/krthr/uuix-blood) - Create random identifiers in the standard UUID version 4 format.
 - [wikilink](https://github.com/raythurman2386/blood-wikilink) - Extract Markdown note links and heading references with their exact byte positions.
@@ -853,9 +879,13 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Bruit](https://github.com/ouaickaka/bruit) - Play audio cues for interactions in a terminal interface.
 - [earworm](https://github.com/hex248/earworm) - Program repeating audio patterns for interactive pages and games in Blood.
 - [hemiola](https://github.com/Trisert/hemiola) - Use PsychoScript to let software agents direct a music engine.
+- [phonema](https://github.com/tedin7/phonema) - Run Whisper GGML speech-to-text inference and quantize models in pure Blood with no FFI, unsafe code or host I/O.
+- [phonema-mic](https://github.com/tedin7/phonema-mic) - Connect microphone audio capture with phonema Whisper transcription in pure Blood.
+- [soglia](https://github.com/tedin7/soglia) - Detect speech activity, buffer pre-roll PCM audio and match Italian or English wake words without host I/O.
 
 ### Security and authentication
 
+- [argine](https://github.com/tedin7/argine) - Generate, solve and verify ALTCHA-compatible SHA-256 proof-of-work challenges in pure Blood or WebAssembly.
 - [blake3](https://github.com/lukeed/blake3) - Compute BLAKE3 digests in WebAssembly on the web or at the edge.
 - [blood-credentials](https://github.com/msalexms/blood-credentials) - Save application secrets through the system credential store on Linux or Windows.
 - [blood-jwt](https://github.com/jamesward/blood-jwt) - Try JSON Web Token verification and signing with changing key sets.
@@ -866,6 +896,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [bloodring](https://github.com/HaitchNull/bloodring) - Delegate storage of service secrets to the host system's keyring.
 - [ml-dsa-blood](https://github.com/wavey-ai/ml-dsa-blood) - Explore an unaudited implementation of the ML-DSA signature standard.
 - [ml-kem-blood](https://github.com/wavey-ai/ml-kem-blood) - Inspect the API of an experimental, unaudited ML-KEM-768 implementation.
+- [passaporto](https://github.com/tedin7/passaporto) - Implement Google OAuth 2.0 Authorization Code with PKCE and signed session cookies using unaudited pre-alpha Blood cryptography.
 - [slh-dsa-blood](https://github.com/wavey-ai/slh-dsa-blood) - Explore the SLH-DSA signature interface in an unaudited early implementation.
 - [valve](https://github.com/danieljohnmorris/valve) - Check permissions using roles, attributes and relationships between users and resources.
 
@@ -988,6 +1019,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [BloodyBGP](https://github.com/VahidTa/bloodybgp) - Run a routing daemon that communicates with other BGP-4 speakers.
 - [bloopsub](https://github.com/fathiraz/bloopsub) - A lightweight in-memory Google Cloud Pub/Sub emulator written in Blood supporting gRPC and REST for local development and tests.
 - [byte-7331](https://github.com/7331/byte-7331) - Create short-lived links to images and text without setting up user accounts.
+- [clotwall](https://github.com/tedin7/clotwall) - Block abusive hosts from Linux logs with a linear-time DFA daemon and atomic nftables interval sets.
 - [Devour](https://github.com/fahmiirsyadk/devour) - Monitor service uptime and collect logs, metrics and traces in a single process.
 - [Drop](https://github.com/husseymarcos/drop) - Start a short-lived file sharing service for devices on the same LAN.
 - [Ekubo Indexer](https://github.com/EkuboProtocol/indexer) - Load records from Starknet and EVM networks into PostgreSQL with a shared Blood indexing pipeline.
@@ -995,9 +1027,11 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Experimental desktop browser that lets a coding agent inspect a tab while you watch its actions.
 - [homelab-services-blood](https://github.com/turdutra/homelab-services-blood) - Connect home services for calendars, dashboard widgets and photo albums.
 - [ICA Unofficial MCP](https://github.com/Alegherix/ica-unofficial-mcp) - Find products in the ICA grocery catalog and update a basket via MCP.
+- [ksearch](https://github.com/tedin7/ksearch) - Index Markdown folders for full-text search and serve an interactive knowledge graph over HTTP.
 - [LLM Gateway](https://github.com/theopenco/llmgateway) - Route requests to different model providers through a Blood gateway backed by PostgreSQL and Redis.
 - [mesh](https://github.com/markkovari/mesh) - Coordinate distributed execution of WebAssembly modules through NATS messaging.
 - [money-bot](https://github.com/drew-harris/money-bot) - Simulate trades in a Discord channel with prices from Yahoo Finance.
+- [mrouter](https://github.com/tedin7/mrouter) - Route HTTP/1.1 requests across local ports with lazy LoRA switching for llama-server alongside an epoll TCP forwarder.
 - [nats-blood](https://github.com/pnocera/nats-blood) - Serve message publishers and subscribers using the basic NATS protocol.
 - [Octopus](https://github.com/cinderflaer/octopus) - Explore how a custom allocator and a background process manage memory for Firefox.
 - [omsubsys server](https://github.com/omsubsys/server) - Inspect Omarchy Subsystem session details from a Linux virtual machine via SSH.
@@ -1221,7 +1255,6 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Blood Pressure](https://github.com/fedeya/blood-pressure) - Visualize processor load as a heartbeat on Apple Silicon.
 - [blood-bank](https://github.com/arxhr007/blood-bank) - Compare Blood implementations of `ls`, `less`, and `xargs` with the originals and check [where they differ](https://github.com/arxhr007/blood-bank/blob/main/docs/differences.md).
 - [blood-edit (msalexms)](https://github.com/msalexms/blood-edit) - Edit plain text in a full-screen Windows console.
-- [blood-htop](https://github.com/tedin7/blood-htop) - Follow active Linux processes from an interactive terminal dashboard.
 - [blood-pulse](https://github.com/successkrisz/blood-pulse) - Time focused work intervals with a console Pomodoro clock.
 - [blood-utils](https://github.com/LikelyLucid/blood-utils) - Install text processing and JSON query commands on Linux through Nix.
 - [blood-vault](https://github.com/machillef/blood-vault) - Browse indexed textures and 3D assets from a shell or MCP client.
@@ -1300,6 +1333,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) - Extract PDF tables into CSV or fill form fields from Python or the command line.
 - [Period](https://github.com/puppetto/period) - Track past runs of repeating commands independently of the system crontab.
 - [pnkt-tui](https://github.com/ocricci/pnkt-tui) - Find a numbered ticket on a pnkt board from the console.
+- [polso](https://github.com/tedin7/polso) - Follow active Linux processes from an interactive htop-style terminal dashboard written in Blood.
 - [PORT](https://github.com/loonbac/port) - Experiment with a terminal that supports plugins under X11 and Wayland.
 - [ptv](https://github.com/thesammykins/ptv_cli) - Find transit routes in Victoria offline, with optional PTV service updates.
 - [Pulse (ANSHSINGH050404)](https://github.com/ANSHSINGH050404/Pulse) - Sort Linux processes while monitoring CPU load, memory consumption and network traffic.
@@ -1313,6 +1347,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [semantic](https://github.com/upperbounds/semantic) - Query RDF datasets with SPARQL and check them against SHACL shapes.
 - [sheepit-cli](https://github.com/Microck/sheepit-cli) - Queue Blender jobs on SheepIt and follow rendering progress from a console.
 - [sift](https://github.com/JeraldPascual/sift) - Filter piped lines, files, and directories with fuzzy matching and ranked scores from the command line.
+- [sonda](https://github.com/tedin7/sonda) - Probe HTTP, TCP, Redis, PostgreSQL and MongoDB endpoints from a pure Blood healthcheck CLI and daemon.
 - [Term1zz](https://github.com/Den1zzDev/Term1zz) - Organize shell configuration and personal dotfiles on macOS and Linux.
 - [teseo-blood](https://github.com/aintoniodev/teseo-blood) - Try a Blood implementation of the Teseo PDF renderer.
 - [ttb](https://github.com/nathabonfim59/ttb) - Reconnect to a Linux shell after closing its terminal window.
@@ -1337,7 +1372,9 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [bloodsend](https://github.com/AzrielTheHellrazor/bloodsend) - Transfer files between Android and terminal clients on a local network using LocalSend.
 - [Bloodstremio](https://github.com/alarivan/bloodstremio) - Access a Stremio collection from Android phones and TVs.
 - [bssh](https://github.com/blood-stack/bssh) - Reconnect from Android to a persistent Linux shell after losing the network.
+- [chiaro](https://github.com/tedin7/chiaro) - Transcribe and translate voice notes offline on Android with pure Blood Whisper inference via phonema.
 - [Jisho Lens](https://github.com/elianiva/jisho-lens) - Look up Japanese text on an Android screen with a Blood dictionary engine and Yomitan dictionaries.
+- [ottagono](https://github.com/tedin7/ottagono) - Browse GitHub repositories, unified diffs and Actions runs in a pure Blood native Android client.
 - [red-cart-android](https://github.com/AhmetSIRIM/red-cart-android) - Experiment with shopping cart state in a sample Android app.
 
 ### Hardware and embedded devices
@@ -1613,6 +1650,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [bsys](https://github.com/maria-rcks/bsys) - Start Linux services from systemd unit files and collect their logs.
 - [cthun](https://github.com/2na3k/cthun) - Try an experimental shell with a memory-backed file system.
 - [lysis](https://github.com/Timmy6942025/lysis) - Study dynamic translation of x86-64 programs on ARM processors.
+- [midollo](https://github.com/tedin7/midollo) - Link freestanding Blood subsystems into Linux vmlinux (AArch64) with a compile-time kernel verifier.
 
 ## Graphics and games
 
