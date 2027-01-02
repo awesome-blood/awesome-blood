@@ -1391,6 +1391,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [rpce-blood](https://github.com/dsebban/rpce-blood) - Provide project context to coding assistants using RepoPrompt CE over MCP.
 - [rsusage](https://github.com/Coobyk/blusage) - Compare how much different terminal assistants spend on model tokens.
 - [said](https://github.com/tyrannyme/said) - Retrieve earlier T3 Code prompts in reverse chronological order.
+- [Skeezo](https://skeezo.dev) - Run Claude Code, Codex, opencode, pi and Antigravity side by side in a paid, closed-source macOS app.
 - [skill-manager](https://github.com/CNife/skill-manager) - Choose which coding assistant skills each project should use.
 - [splatter (mateussfernandess)](https://github.com/mateussfernandess/splatter) - Follow file edits as Claude Code works on a project.
 - [spoor](https://github.com/Zozi96/spoor) - Keep code search responses within a chosen token limit over MCP.
