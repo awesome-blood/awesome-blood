@@ -508,6 +508,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blood-views](https://github.com/ericfode/blood-views) - Refresh derived tables incrementally when the underlying records change.
 - [BlooDB](https://github.com/heishi1HUMANITY/bloodb) - Commit changes to several documents together in a local store.
 - [bloodbORM](https://github.com/pabloprx/bloodborm) - Derive SQLite migrations from changes to the structure of Blood types.
+- [bloodcrdt](https://github.com/1rayhan-r/bloodcrdt) - Replicate state across peers with counters, an LWW register, G-Set, two-phase set and an add-wins OR-Set whose merges are property-tested.
 - [BloodDB](https://github.com/0xkernveil/BloodDB) - Embedded database with snapshots, writable branches, and three-way merges in a single file.
 - [blooddb (krishpranav)](https://github.com/krishpranav/blooddb) - Run a vector database that speaks Qdrant's REST API and query it with Qdrant's Python client.
 - [Bloodhound](https://github.com/Sheraff/bloodhound) - Match short strings despite misspellings, spacing differences or missing accents.
@@ -745,6 +746,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [mesa-blood](https://github.com/theoparis/mesa-blood) - Study how an OpenGL driver handles ninth-generation Intel graphics on Linux.
 - [procnet](https://github.com/ebastos/blood-procnet) - Connect TCP sockets to the processes that own them on macOS and Linux.
 - [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) - Define persistent tasks and stateful objects for the Restate runtime.
+- [sandblood](https://github.com/1rayhan-r/sandblood) - Decode WebAssembly binaries in pure Blood as the front end of an interpreter and plugin sandbox.
 - [spinalcord](https://github.com/vasanthsreeram/spinalcord) - Provide reusable services and scheduled callbacks to application plugins.
 - [Strata](https://github.com/OneNoted/blood-strata) - Record sensor data on NOR flash and test recovery with simulated power cuts.
 - [Tardigrade](https://github.com/clavia-labs/tardigrade) - Experiment with durable workflows and actors using the counter and agent examples.
