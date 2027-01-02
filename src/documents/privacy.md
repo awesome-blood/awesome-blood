@@ -12,7 +12,7 @@ Directory searches, filters and sorting run in your browser. The directory puts 
 
 ## Playground
 
-The [playground](../playground/) downloads Blood and LLVM from this site when you run a program. Compilation and execution happen locally. We do not send your source or output to a server. Reloading clears editor changes. Your browser may retain compiled programs and object files, including strings from your program, until you clear site data.
+The [playground](../playground/) downloads Blood and LLVM from this site when you run a program. Compilation and execution happen locally. We do not send your source or output to a server. A program you run in Web mode can make its own network requests. Reloading clears editor changes. Your browser may retain compiled programs and object files, including strings from your program, until you clear site data.
 
 ## GitHub and external links
 

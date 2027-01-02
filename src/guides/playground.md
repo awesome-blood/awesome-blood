@@ -7,7 +7,7 @@ resources: ["The Blood Book","Bloodletter","Blood by Example"]
 
 ## Run the program online
 
-Choose **Run** or press **Ctrl + Enter** (**⌘ + Enter** on a Mac). The first run loads the compiler. Change `"Blood"` to your name and run it again to see the greeting change.
+Choose **Run** or press **Ctrl + Enter** (**⌘ + Enter** on a Mac). The first run downloads about 44 MiB for Blood and LLVM. Change `"Blood"` to your name and run it again to see the greeting change.
 
 Choose **Reset** to restore the current example. Switching examples also replaces the editor contents. Copy any changes you want to keep before leaving the page. To print a message directly, try [Hello world](../cheatsheet/#hello-world).
 
@@ -25,9 +25,9 @@ The [WebAssembly guide](../webassembly/) shows how to export this function and c
 
 The editor uses [run-blood](https://github.com/jakiestfu/run-blood) to compile Blood 0.0.30 to WebAssembly in your browser. Write a single file with a namespace and a public `main` function. Return a string or a number, or use `std.sys.Stdio.write_out` as in **Score bonus**.
 
-The first run downloads about 44 MiB for Blood and LLVM. Your browser can reuse compiled programs when you run the same code again. Only run code you trust. This editor runs command-line programs in a worker without access to the DOM, network or local files.
+Each of the five examples runs in **Program** mode. Commands run in a worker with a 12-second execution limit and up to 256 KiB of output. Choose **Stop** to cancel. The editor accepts 64 KiB of source.
 
-The editor accepts up to 64 KiB of UTF-8 source and 256 KiB of output. Execution has a 12-second limit. The editor allows 90 seconds in total, including downloads and compilation. Choose **Stop** to cancel or **Reset** to restore the example.
+Use **Tests** to run unit tests or **Web** to mount a Blood Web app. Only run code you trust. Web apps run on the page’s main thread with access to browser APIs and no execution timeout.
 
 For larger projects, [install Blood](../written-in-blood/official-resources/) and open your project [in VS Code](../vscode/). If a program fails to compile, try searching the [compiler error guide](../compiler-errors/).
 

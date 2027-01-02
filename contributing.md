@@ -72,9 +72,9 @@ To feature an indexed repository, move its link from `src/data/repositories.md` 
 
 ### Playground
 
-The [playground](src/playground/Playground.astro) loads [run-blood](https://github.com/jakiestfu/run-blood) on the first run. Vite bundles the compiler and LLVM from npm. You do not need a local Blood installation. Run `npm test` to compile the [examples](src/playground/examples.ts) with the same toolchain and check their output with Node’s WASI host.
+The [playground](src/playground/Playground.astro) passes the examples to the [run-blood](https://github.com/jakiestfu/run-blood) editor. Vite bundles the compiler and LLVM from npm. You do not need a local Blood installation. Run `npm test` to compile the [examples](src/playground/examples.ts) with the same toolchain and check their output with Node’s WASI host.
 
-When updating run-blood, check the Blood version in `src/site.ts`, the first download size, the [guide](src/guides/playground.md) and the [notices](public/playground/THIRD-PARTY-NOTICES.md#playground). In the preview, try Run, Stop, Reset and the intentional error.
+When updating run-blood, check the Blood version in `NOTICE.md`, the first download size, the [guide](src/guides/playground.md) and the [notices](public/playground/THIRD-PARTY-NOTICES.md#playground). In the preview, try Run, Stop, Reset and the intentional error.
 
 The [WebAssembly guide](src/guides/webassembly.md) uses a separate precompiled scoring function. If you change that example, follow the guide and copy the resulting `score.wasm` to `public/examples/`. Check the slider at four, five and six hits against the [playground walkthrough](src/guides/playground.md).
 

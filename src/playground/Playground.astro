@@ -1,130 +1,18 @@
----
-import { bloodVersion } from "../site";
-import { examples } from "./examples";
----
-<section class="lab" aria-label="Blood editor">
-  <div class="top">
-    <select aria-label="Example program">{Object.keys(examples).map(title=><option>{title}</option>)}</select>
-    <div class="actions">
-      <button id="reset">Reset</button>
-      <button id="run" class="button primary" disabled aria-keyshortcuts="Control+Enter Meta+Enter">▶ Run</button>
-    </div>
-  </div>
-  <div class="panes">
-    <div>
-      <label class="bar" for="editor">main.blood <span>Ctrl / ⌘ + Enter</span></label>
-      <div class="editor">
-        <pre id="lines" aria-hidden="true"></pre>
-        <textarea id="editor" autocomplete="off" autocapitalize="off" spellcheck="false" wrap="off" maxlength="65536">{examples["Hello, Blood"]}</textarea>
-      </div>
-    </div>
-    <div>
-      <div class="bar">Output <span id="state" role="status">Ready</span></div>
-      <pre id="output" tabindex="0" aria-live="polite">Run your program to see its output here.</pre>
-    </div>
-  </div>
-  <p class="status">Blood {bloodVersion} · WebAssembly · Code runs locally. The first run downloads Blood and LLVM (about 44 MiB).</p>
-  <noscript>Enable JavaScript to run the compiler in your browser.</noscript>
-</section>
+<blood-repl aria-label="Blood playground">
+  <button type="button">Reset</button>
+</blood-repl>
+<noscript>Enable JavaScript to run Blood in your browser.</noscript>
+
 <script>
+  import "run-blood/repl";
   import { examples } from "./examples";
-  const lab = document.querySelector<HTMLElement>(".lab")!;
-  const editor = lab.querySelector("textarea")!;
-  const example = lab.querySelector("select")!;
-  const run = lab.querySelector<HTMLButtonElement>("#run")!;
-  const out = lab.querySelector<HTMLElement>("#output")!;
-  const state = lab.querySelector<HTMLElement>("#state")!;
-  const lines = lab.querySelector<HTMLElement>("#lines")!;
-  const initial = out.textContent;
-  let active: AbortController | undefined;
-  function finish(label: string, text: string) {
-    active?.abort();
-    active = undefined;
-    run.textContent = "▶ Run";
-    state.textContent = label;
-    out.classList.toggle("error", label === "Error");
-    out.textContent = text;
-  }
-  async function start() {
-    if (active) { finish("Stopped", "Run cancelled."); return; }
-    const source = editor.value;
-    if (!source.trim()) { finish("Error", "Enter a Blood program first."); return; }
-    active = new AbortController();
-    const { signal } = active;
-    run.textContent = "■ Stop";
-    state.textContent = "Starting…";
-    out.classList.remove("error");
-    out.textContent = "";
-    const timer = setTimeout(() => finish("Error", "Timed out. Check your connection or shorten the program."), 90000);
-    signal.addEventListener("abort", () => clearTimeout(timer), { once: true });
-    try {
-      const { run: runBlood } = await import("run-blood");
-      if (signal.aborted) return;
-      const result = await runBlood(source, {
-        signal,
-        onProgress(phase) {
-          state.textContent = phase[0].toUpperCase() + phase.slice(1) + "…";
-        },
-      });
-      if (!signal.aborted) finish("Finished", result || "Program finished without output.");
-    } catch (error) {
-      if (!signal.aborted) finish("Error", error instanceof Error ? error.message : String(error));
-    }
-  }
-  const numbers = () => {
-    lines.textContent = editor.value.split("\n").map((_,i)=>i+1).join("\n");
-    lines.scrollTop = editor.scrollTop;
-  };
-  function reset() {
-    editor.value = examples[example.value as keyof typeof examples];
-    editor.scrollTop = editor.scrollLeft = 0;
-    numbers();
-    finish("Ready", initial);
-  }
-  editor.addEventListener("input", numbers);
-  editor.addEventListener("scroll", () => lines.scrollTop = editor.scrollTop);
-  editor.addEventListener("keydown", e => {
-    if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); start(); }
-  });
-  run.disabled = false;
-  run.addEventListener("click", start);
-  example.addEventListener("change", reset);
-  lab.querySelector("#reset")!.addEventListener("click", reset);
-  numbers();
+
+  const repl = document.querySelector("blood-repl")!;
+  repl.examples = examples;
+  repl.querySelector("button")!.onclick = () => { repl.example = repl.examplePicker.value; };
 </script>
+
 <style>
-  .top, .bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem }
-  .top { margin:1.75rem 0 1rem }
-  select { max-width:100% }
-  #reset, .bar span { color:var(--muted) }
-  #reset:hover { color:white }
-  .panes { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); background:var(--field); border:1px solid var(--rule) }
-  .bar { padding:.65rem 1rem; border-bottom:1px solid var(--rule); font-size:.9rem; color:#eee }
-  .panes > div + div { border-left:1px solid var(--rule); background:#0e0e0e }
-  .editor { display:flex }
-  pre, textarea { height:21rem; font:400 .97rem/1.65 var(--mono); background:transparent; padding:1rem; margin:0; border:0 }
-  textarea { flex:1; min-width:0; resize:none; width:100%; overflow:auto; tab-size:4; outline-offset:-2px; color:#e3e1dd; caret-color:var(--accent) }
-  #lines { text-align:right; color:var(--soft); overflow:hidden; user-select:none; padding-right:0; width:4.5ch }
-  #output { overflow-wrap:anywhere; white-space:pre-wrap; color:#e3e1dd }
-  #output.error { color:var(--accent) }
-  @media(max-width:54rem) {
-    .panes { grid-template-columns:1fr }
-    .panes > div + div { border-left:0; border-top:1px solid var(--rule) }
-    textarea, #lines { font-size:16px; height:18rem }
-    #output { height:9rem }
-  }
-  @media(max-width:36rem) {
-    .top { flex-wrap:nowrap; gap:.75rem; margin-top:1.25rem }
-    select { flex:1; min-width:0; padding-inline-start:.6rem; text-overflow:ellipsis }
-    .actions { flex-shrink:0; gap:.75rem }
-    #run { padding:0 .9rem }
-    #lines, textarea { height:15rem }
-    .bar { font-size:.8rem }
-    #output { height:7rem }
-  }
-  @media(max-width:22rem) {
-    .top { flex-wrap:wrap }
-    select { flex-basis:100% }
-    .actions { width:100%; justify-content:space-between }
-  }
+  blood-repl { display:block; height:480px; border:1px solid var(--rule); --editor-font:var(--mono) }
+  blood-repl:not(:defined) button { display:none }
 </style>
