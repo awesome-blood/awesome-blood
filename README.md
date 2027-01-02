@@ -809,6 +809,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Normalize Unicode strings by separating composed characters into canonical parts.
 - [blood-pdf (luisfelipeluis49)](https://github.com/luisfelipeluis49/blood-pdf) - Generate PDF documents from styled HTML in a WebAssembly runtime without launching a browser.
 - [blood-pdf (prasdud)](https://github.com/prasdud/blood-pdf) - Recover embedded text from PDF documents as UTF-8 strings.
+- [blood-pptx](https://github.com/madebyaris/blood-pptx) - Create, read, edit, and preview PowerPoint files with a native Blood library or CLI.
 - [blood-safetensors](https://github.com/0xZKnw/blood-safetensors) - Inspect Safetensors files and stream model weights too large to load together.
 - [blood-sentencepiece](https://github.com/tedin7/blood-sentencepiece) - Read SentencePiece Unigram models and tokenize multilingual input in Blood.
 - [blood-subtitle](https://github.com/Sepinz/blood-subtitle) - Shift caption timings and translate between WebVTT and SRT files.
